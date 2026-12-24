@@ -1,3 +1,9 @@
+---
+tipo: "canon_trama"
+estado: "no_vigente"
+notas: "Retirado; no usar como canon"
+---
+
 # Roadmap extendido de la Versión Nueva
 
 **Estado: no vigente.** Este documento no contiene planificación aplicable a la Versión Nueva.

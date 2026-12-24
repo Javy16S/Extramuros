@@ -1,3 +1,9 @@
+---
+tipo: "canon_mundo"
+estado: "canon"
+canon_rango: 5
+---
+
 # 🚜 TECNOLOGÍA, TRANSPORTE Y LOGÍSTICA DE EXTRAMUROS
 
 Documento maestro sobre los sistemas mecánicos, vehículos de transporte militar, física de conducción bajo el Flujo y redes de comunicación del **Gobierno en las Sombras** en las islas exteriores.

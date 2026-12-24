@@ -1,3 +1,15 @@
+---
+tipo: "vehiculo"
+codigo: "V1"
+nombre: "Bastión Móvil de Convoy"
+lengua_vieja: "—"
+longitud_m: "15"
+masa: "48 t vacío / 65 t carga"
+clasificacion_ficha: "Vehículo pesado"
+estado: "canon"
+aliases: ["Vehículo · Bastión Móvil", "Bastión Móvil"]
+---
+
 # 🚜 Bastión Móvil de Convoy
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

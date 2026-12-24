@@ -1,3 +1,10 @@
+---
+tipo: "canon_trama"
+estado: "canon"
+canon_rango: 1
+notas: "Prevalece para el ultimo cuarto del Libro 1"
+---
+
 # ARQUITECTURA DEL FINAL DEL LIBRO 1
 
 **Estado:** Dirección narrativa propuesta para sustituir el desenlace actual del Libro 1 en la Versión Nueva.

@@ -1,3 +1,12 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "contexto_importante_previo"
+capitulo: 1
+titulo: "La Fractura"
+estado: "canon"
+aliases: ["Cap 01 · contexto_importante_previo"]
+---
+
 # Contexto Importante Previo - Capítulo 1: La Fractura
 
 *   **Punto de partida:** Leo Vanes (24 años), ex-administrativo metódico, arrastra el trauma de la muerte de sus padres a los 18 años y la desaparición inexplicable de su abuelo Caine meses atrás, caso que la policía archivó.

@@ -1,3 +1,13 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "personajes"
+capitulo: 1
+titulo: "La Fractura"
+estado: "canon"
+aliases: ["Cap 01 · personajes"]
+personajes: ["Leo Vanes", "Inspector Garrido", "Caine Vanes (recuerdo)", "Elena/Haimara (recuerdo)", "Agentes de Sombras"]
+---
+
 # Personajes del Capítulo 1: La Fractura
 
 *   **Leo Vanes (24 años):** Protagonista. Analítico, reservado y desbordado por el dolor y la obsesión metódica. Portador de la pulsera forjada por su abuelo.

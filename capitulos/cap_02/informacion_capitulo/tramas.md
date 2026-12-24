@@ -1,3 +1,12 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "tramas"
+capitulo: 2
+titulo: "La Brecha de Basalto"
+estado: "canon"
+aliases: ["Cap 02 · tramas"]
+---
+
 # Tramas - Capítulo 2
 
 *   **[ACTIVA] Choque con la biosfera titánica:** Leo experimenta la escala monumental de Extramuros, el aire hiperoxigenado y la brutalidad de los depredadores del sotobosque.

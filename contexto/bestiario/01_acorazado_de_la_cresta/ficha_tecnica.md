@@ -1,3 +1,15 @@
+---
+tipo: "criatura"
+codigo: "01"
+nombre: "Acorazado de la Cresta"
+lengua_vieja: "Q'asa Pirqa"
+longitud_m: "8"
+masa: "12-14 t"
+clasificacion_ficha: "C-D (en README)"
+estado: "canon"
+aliases: ["01 · Acorazado de la Cresta", "Acorazado de la Cresta"]
+---
+
 # 🦖 Acorazado de la Cresta (*Q'asa Pirqa*)
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

@@ -1,3 +1,9 @@
+---
+tipo: "registro_vivo"
+estado: "canon"
+actualizado_hasta: "cap_03"
+---
+
 # Registro de Continuidad — EXTRAMUROS
 
 Este archivo mantiene el estado físico exacto, heridas, inventario, ubicación temporal/espacial y personajes al cierre de cada capítulo para asegurar el cumplimiento estricto de la **Ley 1 de Continuidad**.

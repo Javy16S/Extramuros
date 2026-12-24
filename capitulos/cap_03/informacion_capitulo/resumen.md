@@ -1,3 +1,13 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "resumen"
+capitulo: 3
+titulo: "El Peso de la Ladera"
+estado: "canon"
+aliases: ["Cap 03 · resumen"]
+personajes: ["Leo Vanes", "Mason (sin nombrar)", "Elena/Haimara (ausente)"]
+---
+
 # Resumen - Capítulo 3: El Peso de la Ladera
 
 Leo despierta en el interior de una cabaña rústica tras perder el sentido en la cornisa. Se encuentra inmovilizado: dos listones de roble entablillan su articulación derecha fracturada y un emplaste vegetal verde cubre la quemadura circular de su brazo izquierdo, donde la cuenta de su abuelo ardió hasta desintegrarse. El habitante de la choza es un cazador veterano de unos sesenta años, de hombros anchos y mirada de plomo, que no revela su nombre y actúa con una parsimonia práctica. Desliza con el talón una escudilla con caldo caliente de médula, sebo y raíces amargas, calmando el vacío gástrico y los temblores hipoglucémicos de Leo.

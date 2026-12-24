@@ -1,3 +1,9 @@
+---
+tipo: "trabajo_trama"
+estado: "en_debate"
+notas: "Pendiente de consolidar en roadmap y roadmap_detallado"
+---
+
 # 🧭 DOCUMENTO DE TRABAJO: ARQUITECTURA POST-PUERTO RAÍZ Y PROYECCIÓN DE LA OBRA
 
 **Estado:** Documento de debate y consenso en desarrollo.  
@@ -54,13 +60,13 @@ Se elimina cualquier metáfora simplista o caricaturesca («jaulas», «corrales
 
 ## 4. PUNTOS EN DEBATE Y EVALUACIÓN TÉCNICA
 
-### Debate A: El Tiempo de Instrucción de Leo con Mason y la Travesía Antártica de Elena
+### Debate A: El Tiempo de Instrucción de Leo con Mason y la Travesía Polar de Elena
 Se acuerda ampliar la estancia en la cabaña a **3-4 semanas (aproximadamente un mes)** mediante una elipsis funcional, sustentada en la realidad geográfica y médica del viaje:
 
-* **La ruta marítima de Elena (Haimara) desde España:**
-  * Elena no vuela en aerolíneas comerciales ni sale por puertos civiles de Europa (lo que dejaría rastro ante la policía o el Gobierno).
-  * Viaja de forma clandestina como polizona por etapas desde el norte de España hacia la **Antártida**, el único continente bajo control militar y científico absoluto del Gobierno en las Sombras.
-  * En la base antártica, se infiltra en la sentina de un gran buque militar de carga antes de que este zarpe a través del océano austral y el cinturón de tormentas («El Fin del Mundo») hacia las costas de Extramuros.
+* **La ruta marítima de Elena (Haimara) desde el Archipiélago:**
+  * Elena no utiliza transporte comercial ni sale por puertos civiles ordinarios del Archipiélago (lo que dejaría rastro ante la policía o el Gobierno).
+  * Viaja de forma clandestina como polizona por etapas desde el sector norte hacia la **base polar aislada** del Archipiélago, territorio bajo control militar y científico absoluto del Gobierno en las Sombras.
+  * En esa base, se infiltra en la sentina de un gran buque militar de carga antes de que este zarpe a través del océano frío y el cinturón de tormentas («El Fin del Mundo») hacia las costas de Extramuros.
   * Esta travesía de miles de kilómetros en alta mar dura **entre dos y tres semanas**.
 * **Por qué Leo permanece ese mes con Mason (Reacción estrictamente humana):**
   * **Impotencia física real:** Leo es un chico normal de 24 años que tiene la muñeca del carpo partida en pedazos y quemaduras profundas; no puede ni sostener una cantimplora sin doblarse del dolor. A los tres días intenta marcharse a pie por pura desesperación, pero a los cien metros el dolor y la asfixia del aire hiperoxigenado lo tumban en el fango. Comprende con rabia que si sale en ese estado, morirá en la primera zanja antes de encontrar a nadie.

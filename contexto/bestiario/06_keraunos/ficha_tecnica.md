@@ -1,3 +1,15 @@
+---
+tipo: "criatura"
+codigo: "06"
+nombre: "Keraunos"
+lengua_vieja: "Illapa Asiru"
+longitud_m: "25 (env. 32-35)"
+masa: "no indicada"
+clasificacion_ficha: "Clase A condicional (revisar escala)"
+estado: "canon"
+aliases: ["06 · Keraunos", "Keraunos"]
+---
+
 # ⚡ Keraunos (*Illapa Asiru*)
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

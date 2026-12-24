@@ -1,3 +1,15 @@
+---
+tipo: "criatura"
+codigo: "04"
+nombre: "Kólmor (Quitón de Cantera)"
+lengua_vieja: "Q'ara Llip'i"
+longitud_m: "4,5"
+masa: "3,8 t"
+clasificacion_ficha: "Clase D (revisar escala)"
+estado: "canon"
+aliases: ["04 · Kólmor", "Kólmor"]
+---
+
 # 🐚 Kólmor — Quitón de Cantera (*Q'ara Llip'i*)
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

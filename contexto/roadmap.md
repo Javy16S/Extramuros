@@ -1,3 +1,10 @@
+---
+tipo: "canon_trama"
+estado: "canon"
+canon_rango: 4
+notas: "Conflictos abiertos con debate_arquitectura_post_puerto_raiz"
+---
+
 # 🗺️ ROADMAP MAESTRO DE LA NOVELA: EXTRAMUROS (LIBRO 1)
 
 **Estado:** Canónico y vigente. Sustituye cualquier planificación previa basada en cuotas rígidas de capítulos.  
@@ -23,7 +30,8 @@
   * *El veterano duro pero ético:* Mason no es un sádico ni mala persona; es un veterano curtido con un código propio. Se percata de que Leo es un civil sin entrenamiento del archipiélago que ha sobrevivido milagrosamente al salto; dejarlo morir iría contra su conciencia. Además, percibe en él un **potencial biológico latente excepcional** (herencia de Caine).
   * *La instrucción justa y necesaria:* Le enseña lo imprescindible para que no muera en la selva: masticar sin derrochar, respirar conteniendo el diafragma y metabolizar el Flujo gota a gota sin sobrecalentar el corazón ni devorar sus propios músculos.
   * *El anclaje del mapa mental:* Leo une los recuerdos de los relatos de Elena y las fábulas de Caine con la geografía tangible de la Isla I.
-  * *La partida hacia la costa:* Mason no lo apadrina indefinidamente; le da pertrechos básicos y le señala la costa sur como único destino con presencia humana: **Puerto Raíz**. Leo emprende la marcha en solitario, experimentando la escala prehistórica y el sigilo elemental hasta divisar el gigantesco esqueleto fósil.
+  * *La visita del interceptor Wayra (cierre del mes):* Hacia el final de las cuatro semanas de convalecencia, un **Wayra** se desvía de la pista del este/noreste y entra en el claro. Su piloto —un operador **Clase B joven** que no conoce el expediente antiguo de Mason— siente la anomalía sutil del Pozo Muerto, interroga al viejo con sospecha y deja/clava el cartel de búsqueda de **Haimara**. Leo, escondido, descubre a la vez que Elena está aquí fuera y que su anfitrión intimida a un soldado de élite.
+  * *La partida hacia la costa y huida de Mason:* Con el escondite comprometido por el futuro informe del piloto, Mason entrega a Leo pertrechos básicos y lo manda al sur hacia **Puerto Raíz**, sabiendo que él mismo deberá desmontar la cabaña y desaparecer después. Leo emprende la marcha en solitario hasta divisar el gigantesco esqueleto fósil.
 
 ---
 

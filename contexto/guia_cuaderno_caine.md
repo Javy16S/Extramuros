@@ -1,3 +1,8 @@
+---
+tipo: "guia_visual"
+estado: "canon"
+---
+
 # 📓 Guía de Estilo Oficial: «El Cuaderno de Caine»
 
 Este documento establece el estándar visual, compositivo y narrativo para todas las ilustraciones de bestias, flora, reliquias y puntos geográficos pertenecientes al **Cuaderno de Caine** en *EXTRAMUROS*.

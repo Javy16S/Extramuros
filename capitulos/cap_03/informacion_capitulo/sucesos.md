@@ -1,3 +1,12 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "sucesos"
+capitulo: 3
+titulo: "El Peso de la Ladera"
+estado: "canon"
+aliases: ["Cap 03 · sucesos"]
+---
+
 # Sucesos Clave - Capítulo 3: El Peso de la Ladera
 
 1. **Despertar Sensorial y Primeros Auxilios Rudimentarios:**

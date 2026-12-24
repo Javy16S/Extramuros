@@ -1,3 +1,15 @@
+---
+tipo: "criatura"
+codigo: "05"
+nombre: "Ch'usa Wayra"
+lengua_vieja: "Ch'usa Wayra"
+longitud_m: "7,5-8,2 (ficha) / 9 (README)"
+masa: "3,8-4,5 t (ficha) / 7 t (README)"
+clasificacion_ficha: "Clase B-alta (revisar escala)"
+estado: "en_revision"
+aliases: ["05 · Ch'usa Wayra", "Ch'usa Wayra"]
+---
+
 # 🌪️ Ch'usa Wayra (*El Viento Vacío*)
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

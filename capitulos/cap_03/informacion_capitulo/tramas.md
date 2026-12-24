@@ -1,3 +1,12 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "tramas"
+capitulo: 3
+titulo: "El Peso de la Ladera"
+estado: "canon"
+aliases: ["Cap 03 · tramas"]
+---
+
 # Tramas y Arcos - Capítulo 3: El Peso de la Ladera
 
 ### 1. Trama Principal: El Rescate de Elena y el Rumbo a Casa

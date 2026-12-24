@@ -1,3 +1,9 @@
+---
+tipo: "indice_bestiario"
+estado: "canon"
+aliases: ["Bestiario README"]
+---
+
 # 📜 Bestiario de Extramuros — Registro Canónico de Fauna
 
 Este directorio contiene los expedientes zoológicos y ecológicos completos de las especies y entidades de **Extramuros**, vinculados directamente a las láminas de campo del **Cuaderno de Caine**.
@@ -14,6 +20,7 @@ Este directorio contiene los expedientes zoológicos y ecológicos completos de 
 | **03** | **Gólem de Resonancia** | *Rumi Kawsay* / Fauna Lítica | Fauna mineral viva / Guía de navegación biológica | 25–35 cm / 5 kg | Canteras minerales / Base de las brújulas de convoy | [Ver Ficha Técnica](03_golem_resonancia_rumi_kawsay/ficha_tecnica.md) |
 | **04** | **Kólmor** | *Q'ara Llip'i* / Herbívoro Litófago (Clase D) | Quitón de cantera / Tracción y blindaje no-newtoniano | 4,5 m de longitud / 3,8 t | Canteras y taludes rocosos / Suelas de oruga y bandas de rodadura | [Ver Ficha Técnica](04_kolmor/ficha_tecnica.md) |
 | **05** | **Ch'usa Wayra** | *Ch'usa Wayra* / Superdepredador (Clase B-alta) | El Viento Vacío / Cavitación sónica y refrigeración endotérmica | 9 m de longitud / 7 t | Cañones de viento y desfiladeros / Génesis biológica del interceptor *Wayra* | [Ver Ficha Técnica](05_chusa_wayra/ficha_tecnica.md) |
+| **06** | **Keraunos** | *Illapa Asiru* / Clase A condicional (revisar escala) | Depredador aéreo de tormenta / Absorción y descarga eléctrica radial | 25 m de longitud / 32–35 m envergadura | Frentes de tormenta entre Zona 1, Zona 2 y Horizonte Oscuro | [Ver Ficha Técnica](06_keraunos/ficha_tecnica.md) |
 | **07** | **Tigmo («El Emboscador de Fosa»)** | *T'uqu Hap'iq* / Nivel equivalente C-alto (B en colonia) | Emboscador de fosa trampa / Dientes córneos en espiral, boca de esfínter y corona sensorial | 1,5 m de longitud / 110 kg | Fosas en sotobosque y Cueva de los Huesos / Juntas de estanqueidad y sensores mecánicos de convoy | [Ver Ficha Técnica](07_tigmo/ficha_tecnica.md) |
 
 ---

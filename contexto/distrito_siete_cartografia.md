@@ -1,3 +1,9 @@
+---
+tipo: "canon_mundo"
+estado: "canon"
+canon_rango: 5
+---
+
 # 🗺️ CARTOGRAFÍA Y URBANISMO CANÓNICO: DISTRITO SIETE Y LA CIUDAD DE LEO
 
 **Documento Maestro de Worldbuilding Urbano: Escala, Bloques, Nomenclatura Callejera y Topografía.**  
@@ -13,7 +19,7 @@
 
 ### 1.2 Geometría y Escala Global del Distrito Siete
 * **Área Total:** $\approx 2,4\text{ km}^2$ ($1.600\text{ m}$ en eje Norte-Sur $\times$ $1.500\text{ m}$ en eje Este-Oeste).
-* **Población:** $\approx 42.000\text{ habitantes}$. Densidad media-alta en bloques de 3 a 5 plantas construidos entre 1950 y 1975.
+* **Población:** $\approx 42.000\text{ habitantes}$. Densidad media-alta en bloques de 3 a 5 plantas levantados en la gran expansión obrera de hace varias décadas.
 * **Topografía:** Suave pendiente ascendente desde el nivel del mar en los muelles del sureste ($+4\text{ m}$) hasta la cota alta del Parque Septentrional y el Viaducto Norte ($+52\text{ m}$).
 * **Límites Geográficos y Administrativos:**
   * **Norte:** El Parque Septentrional (*Parque del Viento Norte*), el terraplén del ferrocarril en desuso, el Viaducto Norte y la Carretera Comarcal N-14 (la frontera con el exterior censurado).
@@ -73,7 +79,7 @@
      * *Iluminación:* Farolas murales de hierro forjado atornilladas a las fachadas cada 25 metros. Tono amarillento-naranja de vapor de sodio.
      * *Edificación:* Bloques de 4 plantas de ladrillo rojo oscuro tiznado por el humo de las calderas de carbón. Toldos viejos descoloridos por la humedad salina.
   2. **Portal nº 14 (El Hogar de Leo y Buhardilla de Caine):**
-     * Edificio de 1958. Puerta exterior de doble hoja de hierro forjado pintada en negro mate con cristales armados de malla de alambre.
+     * Edificio antiguo de mediados del siglo pasado (mundo propio sin calendario terrestre). Puerta exterior de doble hoja de hierro forjado pintada en negro mate con cristales armados de malla de alambre.
      * Zaguán con baldosas hidráulicas ajedrezadas (blanco y negro desgastado). Batería de ocho buzones de chapa de latón abollados por los años.
      * Escalera central con barandilla de hierro fundido y peldaños de terrazo gris que crujen con eco hueco.
      * **Piso 3º B (Hogar de Leo y Elena):** 52 metros cuadrados. Distribución modesta: cocina estrecha con hornillo de gas y calentador de llama piloto, salón con ventana a la Calle del Salitre donde cruzan los cables del tranvía, cuarto de baño pequeño con ventana al patio interior y dormitorio con armario empotrado donde Leo contó una y otra vez los abrigos vacíos de Elena.

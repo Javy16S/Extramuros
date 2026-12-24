@@ -2,7 +2,10 @@
   "userIgnoreFilters": [
     "__pycache__/",
     "scripts/",
-    "app_outliner/"
+    "app_outliner/",
+    ".agent/",
+    ".agents/",
+    ".venv/"
   ],
   "newLinkFormat": "relative"
 }

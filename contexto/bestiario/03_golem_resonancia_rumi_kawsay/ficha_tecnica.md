@@ -1,3 +1,15 @@
+---
+tipo: "criatura"
+codigo: "03"
+nombre: "Gólem de Resonancia"
+lengua_vieja: "Rumi Kawsay"
+longitud_m: "revisar README"
+masa: "450-650 kg (ficha) / 5 kg (README)"
+clasificacion_ficha: "Fauna lítica"
+estado: "en_revision"
+aliases: ["03 · Gólem de Resonancia", "Rumi Kawsay"]
+---
+
 # 🪨 Gólem de Resonancia (*Rumi Kawsay*)
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

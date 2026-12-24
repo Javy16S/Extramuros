@@ -1,3 +1,12 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "contexto_importante_previo"
+capitulo: 2
+titulo: "La Brecha de Basalto"
+estado: "canon"
+aliases: ["Cap 02 · contexto_importante_previo"]
+---
+
 # Contexto Importante Previo - Capítulo 2
 
 *Condiciones y pilares fundamentales que la narrativa respeta escrupulosamente:*

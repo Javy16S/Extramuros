@@ -1,3 +1,9 @@
+---
+tipo: "canon_estilo"
+estado: "canon"
+canon_rango: 3
+---
+
 # 🖋️ MANUAL DE ESTILO, DICCIONARIO Y DIÁLOGOS: EXTRAMUROS
 
 Documento de referencia para la voz narrativa, la sintaxis, el idiolecto de los personajes y el banco léxico de la novela.

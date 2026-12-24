@@ -1,3 +1,9 @@
+---
+tipo: "registro_vivo"
+estado: "canon"
+actualizado_hasta: "cap_03"
+---
+
 # Registro de conocimiento de Leo
 
 Este archivo es la base para aplicar la **Ley 6 (Focalización estricta)**: **lo que no figura aquí, el narrador y Leo no lo saben.**
@@ -77,14 +83,13 @@ Se actualiza obligatoriamente al cerrar cada capítulo.
 | El anfitrión reacciona con tensión física y silencio hermético ante el nombre de Caine Vanes, negándose a hablar sobre él o admitir que lo conoce. | El viejo de la cabaña al examinar la quemadura de la pulsera. | Cap. 3, interrogatorio junto al hogar. |
 | El anfitrión conoce la verdadera identidad de Elena como «Haimara» («una cría de la selva») y advierte que la costa militarizada ha cerrado el paso. | El viejo de la cabaña. | Cap. 3, discusión acalorada. |
 | El «clic de las dos voces»: los cuentos que Elena le susurraba por las noches en el Distrito Siete («árboles donde cabe una familia», «el arroyo con olor a hierro», «el esqueleto del gran animal en la arena donde atracan los barcos grandes») eran instrucciones reales de navegación y escape hacia el litoral. | Deducción y recuerdo sensorial de Leo al observar la panorámica del valle meridional. | Cap. 3, escena de la puerta. |
-| Ubicación del objetivo: el esqueleto del gran animal y el estuario se encuentran a cuatro jornadas de marcha siguiendo el cauce del río hacia el sur. | El viejo de la cabaña. | Cap. 3, cierre del capítulo. |
+| Ubicación del objetivo: el esqueleto del gran animal y el estuario se encuentran a cuatro jornadas de marcha siguiendo el cauce del río hacia el sur. El anciano lo nombra por primera vez como **Puerto Raíz**. | El viejo de la cabaña. | Cap. 3, líneas 143 y 221. |
 
 **NO sabe (sigue estrictamente prohibido en narración):**
 - El nombre «Mason» (el personaje nunca se lo ha dicho; para Leo es «el viejo», «el hombre» o «el cazador»).
 - Extramuros (para él sigue siendo «este bosque», «este sitio» o «aquí fuera»).
 - Flujo, Caudal o Quietud (el viejo no teoriza con él; solo le enseñó respiración y masticación lenta).
 - Pozo Muerto (solo sabe que el viejo le dijo: «El pastizal está tranquilo porque yo estoy aquí»).
-- Puerto Raíz (solo sabe que al sur está «el esqueleto del gran animal en la arena donde atracan los barcos grandes»).
 - C.L.A.S.E., Clases de bestias (D, C, B, A, S, Omega), Concordato, Vanguardias, Segadores.
 
 **Sospecha y deducciones:**

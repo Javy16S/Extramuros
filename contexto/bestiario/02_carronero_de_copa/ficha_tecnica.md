@@ -1,3 +1,15 @@
+---
+tipo: "criatura"
+codigo: "02"
+nombre: "Carroñero de Copa"
+lengua_vieja: "Suyuntuy"
+longitud_m: "3,2 (env. 7-8)"
+masa: "400-600 kg"
+clasificacion_ficha: "C (en README)"
+estado: "canon"
+aliases: ["02 · Carroñero de Copa", "Carroñero de Copa"]
+---
+
 # 🦅 Carroñero de Copa (*Suyuntuy*)
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

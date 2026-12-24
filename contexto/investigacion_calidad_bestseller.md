@@ -1,3 +1,8 @@
+---
+tipo: "referencia_editorial"
+estado: "canon"
+---
+
 # 🔬 DOSSIER CIENTÍFICO Y EDITORIAL: INVESTIGACIÓN EMPÍRICA DE CALIDAD BEST-SELLER (REVISIÓN CANÓNICA 2.0)
 
 **Fecha:** 12 de Octubre, 2026  

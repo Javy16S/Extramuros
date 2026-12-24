@@ -1,3 +1,9 @@
+---
+tipo: "canon_personajes"
+estado: "canon"
+canon_rango: 6
+---
+
 # 📂 DOSSIER DE PERSONAJES: EXTRAMUROS
 
 ---

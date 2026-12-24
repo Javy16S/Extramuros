@@ -1,3 +1,15 @@
+---
+tipo: "vehiculo"
+codigo: "V2"
+nombre: "Interceptor «Wayra»"
+lengua_vieja: "Wayra"
+longitud_m: "6,5"
+masa: "1.950 kg"
+clasificacion_ficha: "Interceptor rápido"
+estado: "canon"
+aliases: ["Vehículo · Wayra", "Wayra"]
+---
+
 # 🏎️ Interceptor de Vanguardia «Wayra»
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

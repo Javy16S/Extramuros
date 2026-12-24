@@ -1,3 +1,13 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "personajes"
+capitulo: 3
+titulo: "El Peso de la Ladera"
+estado: "canon"
+aliases: ["Cap 03 · personajes"]
+personajes: ["Leo Vanes", "Mason (sin nombrar)", "Elena/Haimara (ausente)"]
+---
+
 # Personajes - Capítulo 3: El Peso de la Ladera
 
 ### 1. Leo Vanes

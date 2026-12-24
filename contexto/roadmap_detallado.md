@@ -1,3 +1,10 @@
+---
+tipo: "canon_trama"
+estado: "canon"
+canon_rango: 4
+notas: "Revisar encabezado Nodo 1.1 duplicado y armonizar con debate"
+---
+
 # 📋 CADENA DE SUCESOS DETALLADOS: EXTRAMUROS (LIBRO 1)
 
 **Estado:** Canónico y vigente. Armonizado con `contexto/roadmap.md`, `contexto/final_libro_1.md` y `contexto/tecnologia_y_transporte.md`.  
@@ -12,11 +19,6 @@
 * **Foco:** Convalecencia, choque sensorial del cuerpo y crudeza del mundo exterior.
 * **Sucesos Obligatorios:**
   1. *El peaje del Flujo:* Leo experimenta las secuelas físicas del colapso (hambre insaciable, calambres en las extremidades, lengua pastosa, inflamación pulmonar por la densidad del oxígeno).
-### Nodo 1.1: El Despertar y el Gasto Biológico
-* **Ubicación:** Cabaña de Mason (Isla I - Bosque de los Ecos).
-* **Foco:** Convalecencia, choque sensorial del cuerpo y crudeza del mundo exterior.
-* **Sucesos Obligatorios:**
-  1. *El peaje del Flujo:* Leo experimenta las secuelas físicas del colapso (hambre insaciable, calambres en las extremidades, lengua pastosa, inflamación pulmonar por la densidad del oxígeno).
   2. *El mentor ético y severo:* Mason es un tipo áspero y duro, pero no un sádico. Reconoce en el cuerpo sin callos ni marcas de Leo a un civil del archipiélago que ha sobrevivido milagrosamente al salto; dejarlo morir iría contra su conciencia. Además, sus sentidos de veterano perciben en Leo destellos de un **potencial biológico dormido y extraordinario** (herencia de Caine).
   3. *La instrucción justa para sobrevivir:* Le enseña lo imprescindible para que no muera en la selva: masticar carne seca sin derrochar, respirar con el diafragma contenido para no inflamar los alvéolos y metabolizar el Flujo gota a gota sin sobrecalentar el corazón ni devorar sus propios músculos.
   4. *El ensamblaje del mapa mental:* Durante los momentos de tregua física, Leo conecta los recuerdos de los relatos nocturnos de Elena y las advertencias de Caine con la realidad orográfica y vegetal que observa desde la cabaña. Comprende que nada era fantasía.
@@ -25,10 +27,11 @@
 * **Ubicación:** Descenso desde el Bosque de los Ecos hacia la llanura y costa sur de Isla I.
 * **Foco:** Soledad, escala prehistórica pura y sigilo de supervivencia.
 * **Sucesos Obligatorios:**
-  1. *La despedida seca:* Mason no es una nodriza; le entrega pertrechos mínimos (cuchillo tosco de hueso, cantimplora vegetal) y le señala la costa sur como único destino con presencia humana: **Puerto Raíz**.
-  2. *El choque con la escala titánica:* Leo avanza en solitario esquivando el sotobosque; árboles milenarios cuyas copas tapan el sol, carroñeros de tamaño amenazante y corrientes saturadas de minerales pesados.
-  3. *La aplicación de la Quietud:* Leo se ve forzado a aplicar el control respiratorio y el paso silencioso aprendidos con Mason para no llamar la atención de bestias territoriales.
-  4. *La primera visión de Puerto Raíz:* Al salir a la depresión costera, Leo divisa a lo lejos el colosal esqueleto fósil de un titán varado en el estuario, cuyas costillas y vértebras cobijan los tinglados y muelles del asentamiento.
+  1. *La visita del Wayra (cierre de las ~4 semanas):* Un interceptor **Wayra** se desvía de la pista del este/noreste hasta el claro. Un piloto **Clase B joven** (sin acceso a expedientes antiguos de Mason) percibe indicios del Pozo Muerto, interroga al viejo con tensión contenida y deja/clava el cartel de búsqueda de **Haimara**. Leo, oculto dentro, descubre que Elena está en Extramuros y que el anciano aguanta sin pestañear a un soldado de élite.
+  2. *La despedida seca y el cambio de escondite:* Sabiendo que el piloto elevará un informe, Mason entrega a Leo pertrechos mínimos (cuchillo tosco de hueso, cantimplora vegetal) y le señala la costa sur (**Puerto Raíz**), con la decisión tomada de abandonar la cabaña tras su partida.
+  3. *El choque con la escala titánica:* Leo avanza en solitario esquivando el sotobosque; árboles milenarios cuyas copas tapan el sol, carroñeros de tamaño amenazante y corrientes saturadas de minerales pesados.
+  4. *La aplicación de la Quietud:* Leo se ve forzado a aplicar el control respiratorio y el paso silencioso aprendidos con Mason para no llamar la atención de bestias territoriales.
+  5. *La primera visión de Puerto Raíz:* Al salir a la depresión costera, Leo divisa a lo lejos el colosal esqueleto fósil de un titán varado en el estuario, cuyas costillas y vértebras cobijan los tinglados y muelles del asentamiento.
 
 ---
 

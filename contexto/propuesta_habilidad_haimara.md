@@ -1,3 +1,9 @@
+---
+tipo: "trabajo_sistema"
+estado: "pausado"
+notas: "Pausado hasta Tierras Huecas (~75% Libro 1)"
+---
+
 # 🧬 DOCUMENTO DE TRABAJO: SISTEMA DE FLUJO, SANGRE Y HABILIDAD DE HAIMARA
 
 **Estado:** Documento de debate, exploración biológica y archivo de dudas críticas (Pausado deliberadamente).  

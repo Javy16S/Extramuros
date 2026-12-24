@@ -1,3 +1,12 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "sucesos"
+capitulo: 2
+titulo: "La Brecha de Basalto"
+estado: "canon"
+aliases: ["Cap 02 · sucesos"]
+---
+
 # Sucesos Principales - Capítulo 2
 
 1. **El cráter de impacto:** Leo despierta en el montículo central elevado de un cráter humeante de cincuenta metros con la muñeca carbonizada; el choque biológico del aire hiperoxigenado le abrasa los pulmones mientras la incredulidad lo asalta al sospechar si él mismo provocó esa detonación.

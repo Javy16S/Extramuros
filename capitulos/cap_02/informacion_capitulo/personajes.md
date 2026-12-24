@@ -1,3 +1,13 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "personajes"
+capitulo: 2
+titulo: "La Brecha de Basalto"
+estado: "canon"
+aliases: ["Cap 02 · personajes"]
+personajes: ["Leo Vanes", "Elena/Haimara (recuerdo)", "Caine Vanes (recuerdo)", "Depredador Acorazado", "Mason"]
+---
+
 # Personajes - Capítulo 2
 
 *   **Leo Vanes (24):** Protagonista. En shock tras el salto cinético que destruyó la pulsera de Omega. Se enfrenta por primera vez a un depredador ciclópeo, escapa mediante un destello reflejo de Flujo y sufre el devastador coste calórico (inanición e hipotermia). Experimenta la soledad absoluta y el efecto del «Pozo Muerto» de Mason antes de colapsar frente a su cabaña.

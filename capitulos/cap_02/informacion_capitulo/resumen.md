@@ -1,3 +1,13 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "resumen"
+capitulo: 2
+titulo: "La Brecha de Basalto"
+estado: "canon"
+aliases: ["Cap 02 · resumen"]
+personajes: ["Leo Vanes", "Elena/Haimara (recuerdo)", "Caine Vanes (recuerdo)", "Depredador Acorazado", "Mason"]
+---
+
 # Resumen - Capítulo 2: La Cueva de los Huesos
 
 Tras ser catapultado a la biosfera titánica de Extramuros y sufrir la destrucción del brazalete de Omega, Leo despierta en una turba húmeda rodeado de árboles ciclópeos y frondas monumentales. La agresión biológica de la atmósfera hiperoxigenada y la escala colosal del entorno lo desbordan mientras un temblor tectónico anuncia la presencia de un depredador cuadrúpedo acorazado de ocho metros (placas de queratina volcánica, espiráculos de vapor pestilente y pico de cizalla aserrado). Guiado por el recuerdo de los mapas de su abuelo Caine, Leo emprende una huida desesperada hacia un espinazo de riscos negros de basalto.

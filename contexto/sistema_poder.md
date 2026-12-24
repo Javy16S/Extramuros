@@ -1,3 +1,9 @@
+---
+tipo: "canon_sistema"
+estado: "canon"
+canon_rango: 2
+---
+
 # ⚡ SISTEMA DE PODER: EL FLUJO Y LA QUIETUD
 
 Documento canónico que define la física, la biología, la escala y las técnicas del sistema de poder en el universo de **Extramuros**.

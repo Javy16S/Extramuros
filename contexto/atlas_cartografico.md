@@ -1,3 +1,10 @@
+---
+tipo: "canon_mundo"
+estado: "canon"
+canon_rango: 5
+notas: "Actualizado a mundo propio analógico, Isla I acotada y Horizonte Oscuro como terra incognita"
+---
+
 # 🗺️ ATLAS CARTOGRÁFICO DE EXTRAMUROS (VERSIÓN DEFINITIVA — CANON OPCIÓN A)
 
 Documento maestro de macro-geografía, geometría planetaria y zonificación de Extramuros.
@@ -8,16 +15,20 @@ Documento maestro de macro-geografía, geometría planetaria y zonificación de 
 
 * **El Planeta es una Supertierra Concreta:**
   * No existe un continente exterior infinito e incontable fuera del mapa. El planeta alberga un océano colosal en el que se ubican **El Archipiélago humano** y las **4 Grandes Masas Continentales Insulares**.
-* **El Horizonte Oscuro Forma Parte de las 4 Islas:**
-  * **Principio Canónico:** El Horizonte Oscuro **NO es una tierra lejana separada**, sino **las vertientes exteriores, altas cordilleras y dorsales inaccesibles de las propias 4 islas**.
-  * Cada isla tiene su frente explorado (costas templadas, cuencas habitables y valles) y su reverso inexplorado (murallas de roca negra, nubes perpetuas de tormenta, relámpagos espectrales y territorio de bestias Clase S / titanes).
+* **El Horizonte Oscuro = *Terra Incognita* (Sin Tormentas Perpetuas Obligatorias):**
+  * **Principio Canónico:** El Horizonte Oscuro **NO es un muro de tormentas mágicas ni necesariamente la zona más peligrosa**; es el nombre que marineros, cartógrafos y colonos dan a **todo lo no explorado ni cartografiado** más allá de las rutas conocidas.
+  * En el **Libro 1**, se menciona sobre todo mediante **anécdotas, rumores y cuadernos de expediciones fallidas** (espíritu de *Grand Line* temprana), dejando su descubrimiento real para arcos posteriores.
+  * Donde hay mención a depredadores colosales en zonas no exploradas, se trata como **fauna de amenaza ecológica extrema** (nunca «Clase S» humana).
 * **Unidad de Medida Fundamental:**
   * **$1\text{ Archipiélago} = 1\text{ Diámetro Terrestre} (\approx 12.742\text{ km})$**.
   * El planeta tiene una escala finita, esféricamente coherente y astronómicamente viable.
 
 ---
 
-## 1. Distribución Geográfica de las 4 Islas y su Horizonte Oscuro
+## 1. Alcance del Mapa en el Libro 1 y Macro-Geografía
+
+> [!important] Criterio de diseño vigente
+> **El mapa conocido del Libro 1 se acota a la Isla I.** Las demás islas existen y pueden contener tribus humanas, culturas, religiones y biomas sin censar, pero su forma exacta y extensión **NO se conocen** en la historia ni existen mapas satelitales que las revelen. La imagen `Mapa_Extramuros_Horizonte_Integrado.jpg` se conserva **solo como referencia interna de autor**, no como mapa diegético.
 
 ### 🏝️ ISLA I — «Isla del Umbral» (Noroeste)
 * **Vertiente Explorada (Sur / Oeste):**
@@ -45,15 +56,16 @@ Documento maestro de macro-geografía, geometría planetaria y zonificación de 
 * **El Horizonte Oscuro de Isla IV (Sur):**
   * La cordillera meridional de la isla forma una muralla de picos volcánicos negros bajo sombras tormentosas.
 
-### 🌍 EL ARCHIPIÉLAGO («Mundo Conocido / La Reserva») (Suroeste)
-* Los continentes de la Tierra que conocemos (América, Europa, África, Asia, Oceanía) descansan en el océano abierto, cercados de forma natural por el **cinturón ciclónico permanente («El Fin del Mundo / Barrera Meteorológica»)**.
-* Sin cúpulas mágicas ni artefactos artificiales: física pura de presión atmosférica y censura militar.
+### 🌍 EL ARCHIPIÉLAGO («Mundo Conocido») (Suroeste)
+* Conjunto de tierras y costas habitadas por la humanidad civil en un mundo propio (sin países ni continentes de la Tierra real), cercado por el **cinturón ciclónico permanente («El Fin del Mundo / Barrera Meteorológica»)**.
+* Sin cúpulas mágicas ni satélites globales: física atmosférica, tecnología analógica pre-digital y censura militar.
 
 ---
 
-## 2. Archivos Cartográficos Oficiales
+## 2. Archivos Cartográficos (Uso Interno de Autor)
 
-* **Mapa Físico Oficial (Estándar):** [Mapa_Extramuros_Horizonte_Integrado.jpg](../Mapa_Extramuros_Horizonte_Integrado.jpg)
-* **Mapa Físico Oficial en Máxima Resolución (UHD 4800×3584):** [Mapa_Extramuros_Horizonte_Integrado_UHD.png](../Mapa_Extramuros_Horizonte_Integrado_UHD.png)
+* **Referencia Macro (Estándar — NO diegética en Libro 1):** [Mapa_Extramuros_Horizonte_Integrado.jpg](../Mapa_Extramuros_Horizonte_Integrado.jpg)
+* **Referencia Macro UHD (4800×3584 — NO diegética en Libro 1):** [Mapa_Extramuros_Horizonte_Integrado_UHD.png](../Mapa_Extramuros_Horizonte_Integrado_UHD.png)
 * **Silueta Base de las 4 Islas (Limpia):** [Mapa_Extramuros_Base_Limpia.jpg](../Mapa_Extramuros_Base_Limpia.jpg)
+* **Mapa de Supervivencia Local (Isla I — Zona 1):** [Mapa_Aereo_Zona1_Recorrido_Leo.jpg](Mapa_Aereo_Zona1_Recorrido_Leo.jpg)
 

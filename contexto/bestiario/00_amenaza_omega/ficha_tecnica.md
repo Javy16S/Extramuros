@@ -1,3 +1,15 @@
+---
+tipo: "criatura"
+codigo: "00"
+nombre: "Amenaza Ø (Omega)"
+lengua_vieja: "Wiñay Qallariy"
+longitud_m: "12-15 (erguida)"
+masa: "incalculable"
+clasificacion_ficha: "Clase Ø (trasciende escala)"
+estado: "canon"
+aliases: ["00 · Amenaza Omega", "Amenaza Omega"]
+---
+
 # 🌌 Amenaza Ø (Omega) — Entidad Asimiladora y Polimórfica
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

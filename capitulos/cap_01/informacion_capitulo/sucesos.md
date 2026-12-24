@@ -1,3 +1,12 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "sucesos"
+capitulo: 1
+titulo: "La Fractura"
+estado: "canon"
+aliases: ["Cap 01 · sucesos"]
+---
+
 # Sucesos del Capítulo 1: La Fractura
 
 1. **La carpeta archivada:** Leo repasa a altas horas de la madrugada el atestado del inspector Garrido que archiva la desaparición de Elena como marcha voluntaria.

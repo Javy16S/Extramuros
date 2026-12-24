@@ -1,3 +1,13 @@
+---
+tipo: "meta_capitulo"
+rol_meta: "resumen"
+capitulo: 1
+titulo: "La Fractura"
+estado: "canon"
+aliases: ["Cap 01 · resumen"]
+personajes: ["Leo Vanes", "Inspector Garrido", "Caine Vanes (recuerdo)", "Elena/Haimara (recuerdo)", "Agentes de Sombras"]
+---
+
 # Resumen - Capítulo 1: La Fractura
 
 Leo Vanes vive sumido en la angustia tras el archivo policial de la desaparición de Elena, dictaminado por el apático inspector Garrido como una "ausencia voluntaria", sumándose al trauma jamás resuelto de la desaparición de su abuelo Caine seis meses atrás. Convencido de que Elena —con quien compartió cuatro años y medio de relación sólida tras la muerte de sus padres— jamás se habría marchado voluntariamente sin su medicación ni su documentación, Leo sale a la calle en plena noche en busca de grabaciones de tráfico y es emboscado por un escuadrón de hombres de traje oscuro con fuerza sobrehumana, quienes lo secuestran y lo encierran en una instalación subterránea clandestina.

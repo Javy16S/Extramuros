@@ -1,3 +1,15 @@
+---
+tipo: "criatura"
+codigo: "07"
+nombre: "Tigmo (Emboscador de Fosa)"
+lengua_vieja: "T'uqu Hap'iq"
+longitud_m: "1,4-1,6"
+masa: "95-130 kg"
+clasificacion_ficha: "Equivalente ecológico C-alto / B colonia"
+estado: "canon"
+aliases: ["07 · Tigmo", "Tigmo"]
+---
+
 # 🐾 Tigmo, «El Emboscador de Fosa» (*T'uqu Hap'iq*)
 
 ![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)

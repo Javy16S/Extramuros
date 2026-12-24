@@ -1,3 +1,9 @@
+---
+tipo: "canon_trama"
+estado: "canon"
+canon_rango: 5
+---
+
 # SINOPSIS Y ESTRUCTURA HISTÓRICA: EXTRAMUROS
 
 **Título:** EXTRAMUROS  

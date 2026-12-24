@@ -1,3 +1,10 @@
+---
+tipo: "canon_personajes"
+estado: "canon"
+canon_rango: 6
+aliases: ["Personajes (Resumen Canonico)"]
+---
+
 # PERSONAJES: EXTRAMUROS
 
 ## Principales

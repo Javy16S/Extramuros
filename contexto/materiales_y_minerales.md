@@ -1,3 +1,9 @@
+---
+tipo: "canon_mundo"
+estado: "canon"
+canon_rango: 5
+---
+
 # 🪨 MATERIALES, MINERALES Y BIOTECNOLOGÍA DE EXTRAMUROS
 
 Documento maestro sobre los materiales singulares, aleaciones geológicas, minerales de resonancia y organismos líticos que sustentan la tecnología y la supervivencia en Extramuros.
