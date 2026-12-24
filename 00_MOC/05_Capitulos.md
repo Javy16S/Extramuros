@@ -26,6 +26,26 @@ Manuscrito acumulado: [[LosCapitulos|LosCapitulos.md]].
 - **Prosa:** [[capitulos/cap_03/cap_03|Cap 03 · El Peso de la Ladera]]
 - **Metadatos:** [[capitulos/cap_03/informacion_capitulo/resumen|Resumen]] · [[capitulos/cap_03/informacion_capitulo/sucesos|Sucesos]] · [[capitulos/cap_03/informacion_capitulo/tramas|Tramas]] · [[capitulos/cap_03/informacion_capitulo/personajes|Personajes]]
 
+### Capítulo 4 — La Corriente Roja
+- **Prosa:** [[capitulos/cap_04/cap_04|Cap 04 · La Corriente Roja]]
+- **Metadatos:** [[capitulos/cap_04/informacion_capitulo/resumen|Resumen]] · [[capitulos/cap_04/informacion_capitulo/sucesos|Sucesos]] · [[capitulos/cap_04/informacion_capitulo/tramas|Tramas]] · [[capitulos/cap_04/informacion_capitulo/personajes|Personajes]]
+
+### Capítulo 5 — La Sombra del Costillar
+- **Prosa:** [[capitulos/cap_05/cap_05|Cap 05 · La Sombra del Costillar]]
+- **Metadatos:** [[capitulos/cap_05/informacion_capitulo/resumen|Resumen]] · [[capitulos/cap_05/informacion_capitulo/sucesos|Sucesos]] · [[capitulos/cap_05/informacion_capitulo/tramas|Tramas]] · [[capitulos/cap_05/informacion_capitulo/personajes|Personajes]]
+
+### Capítulo 6 — La Marea Baja
+- **Prosa:** [[capitulos/cap_06/cap_06|Cap 06 · La Marea Baja]]
+- **Metadatos:** [[capitulos/cap_06/informacion_capitulo/resumen|Resumen]] · [[capitulos/cap_06/informacion_capitulo/sucesos|Sucesos]] · [[capitulos/cap_06/informacion_capitulo/tramas|Tramas]] · [[capitulos/cap_06/informacion_capitulo/personajes|Personajes]]
+
+### Capítulo 7 — El Hundimiento
+- **Prosa:** [[capitulos/cap_07/cap_07|Cap 07 · El Hundimiento]]
+- **Metadatos:** [[capitulos/cap_07/informacion_capitulo/resumen|Resumen]] · [[capitulos/cap_07/informacion_capitulo/sucesos|Sucesos]] · [[capitulos/cap_07/informacion_capitulo/tramas|Tramas]] · [[capitulos/cap_07/informacion_capitulo/personajes|Personajes]]
+
+### Capítulo 8 — La Brecha
+- **Prosa:** [[capitulos/cap_08/cap_08|Cap 08 · La Brecha]]
+- **Metadatos:** [[capitulos/cap_08/informacion_capitulo/resumen|Resumen]] · [[capitulos/cap_08/informacion_capitulo/sucesos|Sucesos]] · [[capitulos/cap_08/informacion_capitulo/tramas|Tramas]] · [[capitulos/cap_08/informacion_capitulo/personajes|Personajes]]
+
 ## Borradores Alternativos de Autor (No Canónicos)
 
 - [[capitulos/cap_01/CAPITULO JAVIER|Cap 01 · Borrador Javier]]

@@ -41,7 +41,7 @@ Listado verificado sobre los archivos reales del Vault para decidir el enfoque d
 3. **Omisión corregida:** `06_keraunos` faltaba en `contexto/bestiario/README.md` (ya añadido con los datos de su ficha).
 4. **Título inconsistente en Capítulo 2:** `capitulos/cap_02/cap_02.md` se titula **«La Brecha de Basalto»**, pero `resumen.md`, `continuidad.md` y `registro_conocimiento.md` lo llaman **«La Cueva de los Huesos»**.
 5. **Encabezado duplicado:** `contexto/roadmap_detallado.md` repite `### Nodo 1.1: El Despertar y el Gasto Biológico`.
-6. **Erratas menores en `contexto/propuesta_habilidad_haimara.md`:** dice «Las 4 vías exploradas» y lista **5** (Vía 1–5); además menciona «Capítulos 1 a 6» cuando solo hay 3 redactados.
+6. **Errata menor en `contexto/propuesta_habilidad_haimara.md`:** dice «Las 4 vías exploradas» y lista **5** (Vía 1–5). *(Nota: al sincronizar con `origin/main`, ya existen capítulos `cap_01` a `cap_08` redactados; falta actualizar `continuidad.md` y `registro_conocimiento.md` más allá del Cap. 3 y armonizar `cap_04`–`cap_08` con la escena del `Wayra` en la cabaña si procede).*
 7. **Desajuste menor en `capitulos/cap_03/informacion_capitulo/personajes.md`:** indica que Leo ignora que Elena procede del exterior, mientras `registro_conocimiento.md` (Cap. 3) ya registra el clic de las dos voces y el comentario del ermitaño («una cría de la selva»).
 
 ---
