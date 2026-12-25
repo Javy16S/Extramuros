@@ -1,40 +1,34 @@
 # CAPÍTULO 3: EL PESO DE LA LADERA
 
-Grasa y humo de pino. El olor llegó antes que la vista.
+Leo despertó con la boca pastosa y un dolor punzante que le subía desde la muñeca rota hasta el hombro.
 
-El aire entraba por las rendijas de los maderos con una pesadez vegetal que pegaba la lengua al paladar, cargado de un vaho de hierba que no traía el frescor de las lluvias urbanas. A ese hedor se sumó el sonido rítmico de una lasca de pedernal: el filo raspaba corteza sobre una tabla, compasado con el chasquido lento de una brasa entre piedras.
+Lo primero que reconoció fue el calor seco de una lumbre cercana y un olor penetrante a humo de pino y grasa animal. Tenía la mejilla izquierda pegada a una tarima de madera basta, cubierta de serrín y restos de ceniza. Acompasado con el crepitar de las brasas, sonaba un raspado regular y seco, como el filo de una herramienta trabajando sobre una tabla.
 
-Leo intentó mover el cuello.
+Intentó incorporarse apoyando las manos en el suelo, pero una sacudida ardiente en el brazo derecho lo obligó a detenerse con un quejido ahogado.
 
-Piedra viva.
+Alguien le había colocado un armazón rígido alrededor de la muñeca: dos listones de roble labrados ceñían la articulación, atados con varias vueltas de cuerda de tripa y nudos firmes. En el antebrazo izquierdo, sobre la quemadura circular donde antes llevaba la pulsera de su abuelo, notó la tirantez de un emplaste de hierbas machacadas que desprendía un fuerte olor a vinagre.
 
-Las vértebras crujieron con un tirón que le bajó por la espalda hasta la cintura. Tenía la mejilla izquierda pegada a tablones, entre surcos de serrín y astillas de ceniza. Al buscar apoyo con las manos para incorporarse, la extremidad derecha chocó contra un armazón rígido: dos listones de roble labrados a punta de cuchillo ceñían la articulación, sujetos con tres vueltas de cuerda de tripa y nudos firmes. El hueso astillado palpitaba por dentro, con una punzada continua que le trepaba hasta la juntura del codo.
+Apretó los dientes y logró sentarse despacio, apoyando la espalda contra la pared de troncos calafateados con barro. La madera trasmitía la helada de la sierra a través de la camisa rota, y el esfuerzo le provocó una náusea seca en el estómago.
 
-En el antebrazo izquierdo, la quemadura circular donde había llevado la cuenta de Caine mostraba un emplaste de hojas machacadas. El ungüento tiraba de los bordes con escozor y desprendía tufo a vinagre.
+El raspado se detuvo.
 
-Apretó los molares. Flexionó el vientre para sentarse.
+Leo parpadeó un par de veces hasta que la vista se le aclaró.
 
-El esfuerzo le vació el pecho en el acto. El estómago se contrajo en un calambre; carraspeó para contener la náusea y apoyó la espalda contra el tabique de troncos sellados con barro, notando cómo la madera trasmitía la helada de la sierra a través de la camisa rota.
+La cabaña era pequeña y sólida, levantada con fustes gruesos de abeto. De las vigas del techo colgaban manojos de hierbas secas, tiras de cecina ensartadas en mimbres y vejigas infladas para conservar la grasa. Junto a una chimenea de piedra, sentado sobre un tocón ancho, un hombre corpulento de cabello cano cortado a trasquilones sostenía una vara entre las piernas. Llevaba un chaleco de cuero gastado y pantalones de lona con remiendos en las rodillas. En los brazos se le marcaban cicatrices viejas, señales de cortes limpios y rozaduras de roca.
 
-El raspado cesó.
+Rondaba los sesenta años. La tranquilidad con la que asentaba las botas en el suelo transmitía la solidez de una viga maestra.
 
-Leo alzó la cabeza. Parpadeó dos veces. La neblina de las pupilas comenzó a disiparse.
+Sus ojos, grises y pesados como el plomo, se clavaron en él.
 
-La cabaña medía unos cinco metros de fondo, levantada con fustes macizos de abeto calafateados con arcilla de los que colgaban manojos de hierba, tiras de cecina ensartadas en mimbres y vejigas infladas con aire para conservar la grasa. Junto a una chimenea de lajas, sobre un tocón, un sujeto de hombros anchos y cabello cano cortado a trasquilones sostenía una vara entre los muslos. Vestía chaleco de cuero y pantalones de lona con remiendos de pellejo en las rodillas. Sus brazos mostraban cicatrices antiguas, marcas de rozaduras de canchal y herramientas de filo.
+—Si vas a soltar bilis, hazlo hacia el fuego —dijo el cazador, con una voz áspera y tranquila—. La tarima cuesta dos semanas de hacha y no pienso raspar tus sobras.
 
-Sesenta años, quizá más. La calma con que asentaba las botas en el maderamen transmitía la solidez de una viga maestra.
+Leo respiró despacio. Cada bocanada de aquel aire denso le dejaba un regusto áspero en la garganta.
 
-Sus ojos, grises como el plomo, se clavaron en Leo.
+—¿Dónde... —la garganta le falló; tosió para aclararse y probó de nuevo—. ¿Dónde estamos?
 
-—Si vas a soltar bilis, hazlo hacia el fuego —dijo el cazador. La voz tenía un timbre áspero, limpio de adornos, semejante al choque de dos cantos en el fondo de una zanja—. La tarima cuesta dos semanas de hacha. No pienso raspar tus sobras.
+El viejo no contestó de inmediato. Pasó la uña del pulgar por la punta de la madera para comprobar el filo, dejó el pedernal sobre un trapo aceitado y alargó el pie hacia un cuenco de barro que reposaba junto a las ascuas. Con un empuje medido del talón, deslizó el recipiente por las tablas del suelo. La escudilla patinó tres metros y se detuvo a dos palmos de Leo sin derramar una gota de caldo.
 
-Leo respiró despacio. Cada bocanada de aquel vaho de resina le dejaba aspereza en la campanilla.
-
-—¿Dónde... —la garganta le falló; tosió con un quejido y probó de nuevo—. ¿Dónde está esto?
-
-Silencio. El anfitrión no respondió de inmediato. Pasó la uña del pulgar por la punta de la madera para verificar el filo, dejó el pedernal sobre un trapo aceitado y alargó el pie hacia un cuenco de barro que reposaba junto a las ascuas. Con un empuje medido del talón, deslizó el recipiente por las tablas del suelo. La escudilla patinó tres metros y se detuvo a dos palmos de las piernas de Leo sin derramar una gota del caldo.
-
-—Traga —ordenó el viejo—. A sorbos cortos. Si bebes de golpe, el estómago lo devolverá antes de que llegue a las tripas.
+—Traga —dijo el anciano—. A sorbos cortos. Si bebes de golpe, el estómago lo devolverá antes de que baje a las tripas.
 
 El vapor subió hasta la nariz de Leo: médula de caza, sebo de monte y raíces.
 

@@ -150,7 +150,7 @@ Los registros oficiales consignan muy pocos individuos Clase S vivos simultánea
     *   **Los Segadores:** Son una estirpe ancestral que habita Extramuros desde hace siglos. Toda su genética está adaptada y mutada. Los informes atribuyen capacidades de nivel S a sus miembros más peligrosos, pero la organización no está censada y no se ha verificado la clasificación individual de todos sus miembros.
     *   **El Gobierno en las Sombras:** Posee sus propios Clase S (agentes de intervención definitiva, modificados con biomasa de titán).
     *   **Caine ("El Inmortal"):** Clase S y miembro del Gobierno en las Sombras. Su única habilidad singular conocida es la *Regeneración de Caudal*: reconstruye su propio cuerpo casi al instante y puede iniciar la regeneración localizada de tejido vivo ajeno o vegetal mediante contacto directo. Mientras mantiene el contacto, la regeneración externa corre a costa de las reservas de Caine. Si retira la mano, Caine deja de sostenerla: el proceso solo puede continuar si el organismo afectado consigue alimentarlo con su propio Flujo y sus reservas; no se activa automáticamente ni concede al afectado una capacidad regenerativa nueva. Puede reconstruir por completo una extremidad amputada de una persona viva, pero es un proceso prolongado y de coste muy alto que exige que la regeneración se mantenga; no revive organismos muertos ni afecta a materia inerte. La regeneración le permite llevar sus músculos a una descarga extrema y reparar continuamente el daño que esa descarga causa, sosteniendo aceleraciones y esfuerzos muy por encima de lo habitual. La capacidad no crea energía: el esfuerzo consume sus reservas metabólicas y puede agotarlo por completo. Su potencia ofensiva directa ronda la de un Clase A; su designación S se debe a que impone el Flujo sobre tejido vivo externo y a la combinación excepcional de descarga y reparación, no a que cada golpe sea más fuerte que el de cualquier Clase S.
-    *   **Fauna titánica:** Los animales se describen mediante adaptaciones de especie y categorías de amenaza ecológica, no con la C.L.A.S.E. humana. El titán cuyo fósil sostiene Puerto Raíz es una amenaza ecológica extrema.
+    *   **Fauna titánica:** La fauna posee su **propia escala C.L.A.S.E. de amenaza biológica y táctica** (detallada en la Sección VIII), que es **asimétrica** respecto a la escala humana. El titán cuyo fósil sostiene Puerto Raíz corresponde a una amenaza de escala **Clase S** continental.
 
 ### Ejemplos de habilidades singulares excepcionales:
 Nacen de mutaciones biológicas individuales y pueden expresarse dentro del cuerpo o afectar el entorno; no todas son visibles ni obedecen al mismo mecanismo:
@@ -163,7 +163,34 @@ Nacen de mutaciones biológicas individuales y pueden expresarse dentro del cuer
 
 ---
 
-## VIII. EL ENFRENTAMIENTO TÁCTICO CONTRA FAUNA TITÁNICA
+## VIII. CLASIFICACIÓN C.L.A.S.E. DE FAUNA (ESCALA BIOLÓGICA Y ASIMETRÍA)
+
+El Cuerpo de Contención, los cartógrafos y los exploradores veteranos también emplean las letras **C.L.A.S.E. (`D`, `C`, `B`, `A`, `S` y la anomalía `Ø`)** para catalogar a las especies de Extramuros. Sin embargo, **la C.L.A.S.E. de fauna y la C.L.A.S.E. humana son dos escalas paralelas y asimétricas**.
+
+### 1. Qué mide la C.L.A.S.E. en bestias
+Mientras la escala humana mide las Unidades de Caudal (UC) operativas de un organismo de ~70–80 kg, la escala de fauna evalúa el **nivel de amenaza biológica y táctica** de una especie en su hábitat:
+*   **Masa y geometría titánica:** Tonelaje, alcance físico y capacidad de demolición por inercia pura.
+*   **Blindaje biológico:** Densidad de quitina, placas óseas, piel fibrosa o estructuras no-newtonianas que anulan munición convencional.
+*   **Adaptación de Flujo de especie:** Mecanismos biológicos heredados (cavitación sónica, descarga eléctrica, detección de Caudal, regeneración o fosas sensoriales).
+*   **Impacto ambiental / territorial:** Si la especie actúa en solitario, en colonia o altera las condiciones físicas del entorno.
+
+### 2. La Regla de Asimetría Estricta (Cero equivalencia 1:1)
+**Una bestia de Clase X es muy superior en fuerza bruta y resistencia a un humano de Clase X.** La misma letra indica el peldaño jerárquico dentro de su propio reino, nunca un empate en combate directo:
+*   Un humano **Clase A** puede cazar o contener bestias **Clase C** o **Clase B** usando táctica, terreno o ventaja de grupo, pero **no puede derrotar en solitario a una bestia Clase A** (como el *Keraunos*).
+*   Enfrentarse a una bestia del mismo rango o superior exige **infraestructura militar, vehículos acorazados, escuadrones coordinados o un usuario Clase S**.
+
+| Rango Fauna | Criterio Biológico y Táctico | Ejemplos Canónicos | Relación frente a Usuarios Humanos |
+| :--- | :--- | :--- | :--- |
+| **Clase D** | Fauna pesada o acorazada sin capacidades ofensivas extremas; peligrosa por masa, mordida o defensa pasiva. | *Kólmor* (`04`), *Acorazado de la Cresta* (`01`, D–C). | Letal para un civil o **Clase D** aislado. Contenible por tropas **Clase C/B** con armamento perforante o terreno favorable. |
+| **Clase C** | Depredadores ágiles, rastreadores de Caudal o emboscadores letales con blindaje o sentidos especializados. | *Carroñero de Copa* (`02`), *Tigmo* solitario (`07`), *Nictia* (`08`, C-alto). | Exige escuadrones **Clase C/B** o un **Clase B** veterano alerta; un descuido resulta fatal incluso para usuarios entrenados. |
+| **Clase B** | Superdepredadores territoriales o colonias coordinadas con adaptaciones de Flujo de alto impacto (sónicas, térmicas o de trampa). | *Ch'usa Wayra* (`05`), colonia de *Tigmos* (`07`), *Sinapta* completa (`09`, *D* por cinta suelta). | Destruye pelotones regulares (**Clase C**). Requiere **Clase B alto** en grupo, artillería pesada o un **Clase A** con ventaja táctica. |
+| **Clase A** | Depredadores ápice capaces de alterar condiciones locales a escala táctica (descargas masivas, devastación de puestos avanzados). | *Keraunos* (`06`). | **Un Clase A humano no puede derrotarlo en solitario.** Requiere refugios acorazados, baterías antiaéreas/pararrayos, múltiples **Clase A** o intervención **Clase S**. |
+| **Clase S** | Titanes continentales cuya sola presencia o desplazamiento redefine la geografía y el ecosistema. | *El Bastión* (Titán Orográfico). | Fuera de escala militar ordinaria. Solo abordable mediante evasión, evacuación o estrategia quirúrgica de múltiples **Clase S** (Sección IX). |
+| **Clase Ø (Omega)** | Entidades anómalas que rompen la biología conocida (asimilación polimórfica, trasciende la taxonomía estándar). | *Amenaza Ø* (`00`). | Amenaza de extinción local. Protocolo de aislamiento absoluto y prohibición de contacto. |
+
+---
+
+## IX. EL ENFRENTAMIENTO TÁCTICO CONTRA FAUNA TITÁNICA
 
 Si dos humanos Clase S (como Valen y Bruno) se enfrentan a un titán de amenaza ecológica extrema:
 *   **La Victoria Quirúrgica:** Nunca luchan midiendo fuerza bruta frontal (el titán los aplastaría). La victoria exige Quietud para aproximarse sin ser detectados, pulsos de frecuencia para saturar los receptores sensoriales del monstruo y la aplicación de masa inercial multiplicada en un punto neurálgico (cráneo o juntura espinal).

@@ -48,6 +48,10 @@ Para cada escena:
    - Leo **decide** algo en cada escena, aunque sea mal. Un protagonista que solo reacciona aburre al lector juvenil.
    - La información llega cuando Leo la necesita, nunca antes (ver `mundo-y-criaturas`).
    - Nada de flashbacks de más de 150 palabras en mitad de una escena de tensión. Si el pasado es imprescindible, fragmentado en destellos de 1–3 frases.
+   - **Restricción desautomatizadora anti-inercia (Técnica de ruptura sintáctica):** Aplica en cada escena al menos una restricción que rompa el patrón predecible de IA:
+     * *Apertura:* Arranca con un objeto material, un dato cuantitativo o una subordinada larga (vetada la introspección neutra).
+     * *Giro/Textura:* Incluye un malentendido práctico que no se aclare, un olor o residuo físico poco poético, o una frase continua de >45 palabras sin pausas.
+     * *Cierre de escena:* Corta en seco a media acción o con un silencio tenso sin respuesta; **vetado cerrar el último párrafo con frase-aforismo o moraleja sentenciosa** (`punchy_endings` <= 35%).
 4. Guarda la escena en `capitulos/capXX_borrador.md` (o la ruta que use el autor).
 
 ## Fase 4 — Autorrevisión

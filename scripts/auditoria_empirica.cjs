@@ -69,7 +69,8 @@ const COLOCACIONES_IA = [
 const FALSOS_CONTRASTES = [
   /\bno (era|fue|es|había|hubo|se \w+|\w+ó|\w+aba|\w+ía)\b[^.;:]{0,90}[;:]\s*\w+/gi,
   /\bno (era|fue|es|eran|fueron)\b[^.]{0,90}\bsino\b/gi,
-  /\bno (mostraba|mostraban|tenía|tenían|parecía|parecían)\b[^.;]{0,90}[;:]/gi
+  /\bno (mostraba|mostraban|tenía|tenían|parecía|parecían)\b[^.;]{0,90}[;:]/gi,
+  /\bno (era|fue|es|eran|fueron|había|hubo)\b[^.!?]{1,60}[.!?]\s+(era|fue|es|eran|fueron|había|hubo)\b/gi
 ];
 
 const PATRON_SIMIL = /\bcomo (si|un|una|el|la|los|las|unos|unas|quien|cuando|al)\b|\bdel tamaño de\b|\bancho como\b|\bancho que\b/gi;
@@ -179,6 +180,71 @@ function calcularEstadisticasLongitud(oraciones) {
   };
 }
 
+function calcularMATTR(palabras, ventana = 100) {
+  if (palabras.length < ventana) {
+    return palabras.length === 0 ? 0 : (new Set(palabras).size / palabras.length);
+  }
+  let suma = 0, conteo = 0;
+  for (let i = 0; i <= palabras.length - ventana; i += 10) {
+    suma += new Set(palabras.slice(i, i + ventana)).size / ventana;
+    conteo++;
+  }
+  return Math.round((suma / conteo) * 1000) / 1000;
+}
+
+function calcularParaCV(parrafos) {
+  const longitudes = parrafos.map(p => contarPalabras(p));
+  if (longitudes.length <= 3) return 1.0;
+  const media = longitudes.reduce((a, b) => a + b, 0) / longitudes.length;
+  if (media === 0) return 0;
+  const varianza = longitudes.reduce((acc, v) => acc + Math.pow(v - media, 2), 0) / longitudes.length;
+  return Math.round((Math.sqrt(varianza) / media) * 100) / 100;
+}
+
+const ARTICULOS_OPENER = new Set(['el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas']);
+
+function calcularOpenerShare(oraciones) {
+  const openers = oraciones.map(s => {
+    const w = s.match(/[a-zA-ZáéíóúÁÉÍÓÚñÑ]+/);
+    return w ? w[0].toLowerCase() : null;
+  }).filter(Boolean);
+  if (openers.length === 0) return { rawShare: 0, rawWord: '', lexShare: 0, lexWord: '' };
+
+  const rawCounts = {}, lexCounts = {};
+  openers.forEach(w => {
+    rawCounts[w] = (rawCounts[w] || 0) + 1;
+    if (!ARTICULOS_OPENER.has(w)) {
+      lexCounts[w] = (lexCounts[w] || 0) + 1;
+    }
+  });
+
+  const maxRawCount = Math.max(...Object.values(rawCounts));
+  const rawWord = Object.keys(rawCounts).find(k => rawCounts[k] === maxRawCount);
+
+  const lexValues = Object.values(lexCounts);
+  const maxLexCount = lexValues.length > 0 ? Math.max(...lexValues) : 0;
+  const lexWord = maxLexCount > 0 ? Object.keys(lexCounts).find(k => lexCounts[k] === maxLexCount) : '';
+
+  return {
+    rawShare: Math.round((maxRawCount / openers.length) * 1000) / 10,
+    rawWord,
+    lexShare: Math.round((maxLexCount / openers.length) * 1000) / 10,
+    lexWord
+  };
+}
+
+function calcularPunchyEndings(parrafos) {
+  const largos = parrafos.filter(p => segmentarOraciones(p).length >= 3);
+  if (largos.length === 0) return 0;
+  let punchy = 0;
+  for (const p of largos) {
+    const sents = segmentarOraciones(p);
+    const ult = sents[sents.length - 1];
+    if (contarPalabras(ult) <= 6) punchy++;
+  }
+  return Math.round((punchy / largos.length) * 1000) / 10;
+}
+
 function analizarArchivo(rutaArchivo, terminosProhibidos = []) {
   const contenido = fs.readFileSync(rutaArchivo, 'utf8');
   const textoLimpio = limpiarTexto(contenido);
@@ -249,15 +315,27 @@ function analizarArchivo(rutaArchivo, terminosProhibidos = []) {
   }
   const adjetivosPorMil = totalPalabras > 0 ? (countAdjetivos / totalPalabras) * 1000 : 0;
 
-  // 9. Type-Token Ratio (Diversidad léxica)
+  // 9. Type-Token Ratio (Diversidad léxica) y MATTR
   const vocabUnico = new Set(tokens);
   const ttr = tokens.length > 0 ? (vocabUnico.size / tokens.length) * 100 : 0;
+  
+  // 10. Métricas del Arnés Anti-Voz IA (MATTR, ParaCV, OpenerShare, PunchyEndings)
+  const parrafos = textoLimpio.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
+  const mattr = calcularMATTR(tokens);
+  const paraCV = calcularParaCV(parrafos);
+  const opener = calcularOpenerShare(oraciones);
+  const punchy = calcularPunchyEndings(parrafos);
 
   return {
     ruta: rutaArchivo,
     totalPalabras,
     oraciones: metricasRitmo,
     ttr: Math.round(ttr * 10) / 10,
+    mattr,
+    paraCV,
+    opener,
+    punchyEndings: punchy,
+    totalParrafos: parrafos.length,
     adjetivos: {
       total: countAdjetivos,
       porMil: Math.round(adjetivosPorMil * 10) / 10,
@@ -318,10 +396,13 @@ function imprimirInforme(datos) {
   } else {
     console.log('   🟡 BURSTINESS MODERADA: Aceptable, pero con margen de alternancia rítmica.');
   }
+  console.log(`   - Varianza de párrafos (Para-CV σ/μ): ${datos.paraCV} [Objetivo >= 0.45: ${datos.paraCV >= 0.45 ? '✅ Alternancia orgánica' : '⚠️ Bloques planos de IA'}]`);
+  console.log(`   - Remates aforísticos cortos (Punchy): ${datos.punchyEndings}% [Objetivo <= 35%: ${datos.punchyEndings <= 35 ? '✅ Cierres naturales' : '⚠️ Cierre de párrafo artificial'}]`);
 
   // DIVERSIDAD LÉXICA
-  console.log(`\n2. DIVERSIDAD LÉXICA (Type-Token Ratio):`);
-  console.log(`   - TTR: ${datos.ttr}% [Prosa rica: > 42% en textos < 2.000 palabras]`);
+  console.log(`\n2. DIVERSIDAD LÉXICA (TTR y MATTR):`);
+  console.log(`   - TTR Bruto:                     ${datos.ttr}% [Prosa rica: > 42% en textos < 2.000 palabras]`);
+  console.log(`   - MATTR (Ventana 100 palabras):  ${datos.mattr} [Objetivo >= 0.68: ${datos.mattr >= 0.68 ? '✅ Vocabulario dinámico' : '⚠️ Empobrecimiento léxico'}]`);
 
   // SÍMILES
   console.log(`\n3. DENSIDAD DE SÍMILES EXPLICÍCITOS ("como...", "del tamaño de..."):`);
@@ -350,6 +431,11 @@ function imprimirInforme(datos) {
   // FALSOS CONTRASTES Y CLICHÉS
   console.log(`\n5. VICIOS SINTÁCTICOS DE IA Y COLOCACIONES:`);
   console.log(`   - Falsos contrastes ("No era X; era Y"): ${datos.falsosContrastes} [Objetivo: 0]`);
+  console.log(`   - Anáfora de apertura (Opener Share):`);
+  const alertaLex = datos.opener.lexShare > 12.0;
+  const alertaRaw = datos.opener.rawShare > 24.0;
+  console.log(`     • Léxica (sin artículos):  ${datos.opener.lexShare}% con "${datos.opener.lexWord}" [Objetivo <= 12%: ${!alertaLex ? '✅ Rotación correcta' : '⚠️ Repetición de sujeto/conector'}]`);
+  console.log(`     • Bruta (con artículos):   ${datos.opener.rawShare}% con "${datos.opener.rawWord}" [Normal español <= 24%: ${!alertaRaw ? '✅ Gramatical' : '⚠️ Sesgo de inicio'}]`);
   console.log(`   - Colocaciones / Clichés de IA detectados: ${datos.colocacionesIA.total} [Objetivo: <= 1]`);
   if (datos.colocacionesIA.total > 0) {
     console.log(`     Hits: ${datos.colocacionesIA.ejemplos.join(' | ')}`);

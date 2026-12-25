@@ -5,7 +5,7 @@ nombre: "Tigmo (Emboscador de Fosa)"
 lengua_vieja: "T'uqu Hap'iq"
 longitud_m: "1,4-1,6"
 masa: "95-130 kg"
-clasificacion_ficha: "Equivalente ecológico C-alto / B colonia"
+clasificacion_ficha: "Clase C-alto / Clase B (colonia)"
 estado: "canon"
 aliases: ["07 · Tigmo", "Tigmo"]
 ---
@@ -32,12 +32,12 @@ aliases: ["07 · Tigmo", "Tigmo"]
 
 ## 2. Nivel de amenaza
 
-La C.L.A.S.E. se reserva al personal humano y militar. La fauna se describe con un nivel de amenaza ecológico.
+La fauna utiliza su propia **escala C.L.A.S.E. de amenaza biológica y táctica** (asimétrica respecto a la escala humana; ver `contexto/sistema_poder.md`, Sección VIII).
 
-| Situación | Nivel de amenaza ecológico |
+| Situación | Clasificación de Fauna |
 |---|---|
-| Ejemplar solitario en fosa | Equivalente a Clase C, alto |
-| Colonia (4 a 8 fosas conectadas) | Equivalente a Clase B |
+| Ejemplar solitario en fosa | Clase C-alto |
+| Colonia (4 a 8 fosas conectadas) | Clase B |
 
 *Por qué sube en colonia:* Las fosas comparten galerías, el terreno cede por secciones y un grupo que se separa tiene dificultad para volver sobre sus pasos.
 

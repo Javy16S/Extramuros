@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "titulo": "EXTRAMUROS — Atlas Cartográfico Dinámico",
+    "version": "1.0",
+    "escala_archipielago_km": 12742,
+    "archipielago_px_ancho": 250,
+    "km_por_px": 50.968,
+    "nota": "Coordenadas en píxeles sobre el lienzo base 1200x896 (Mapa_Extramuros_Base_Limpia.jpg). Edita 'zonas_exploradas' y 'nodos' para ir abriendo el Horizonte Oscuro conforme avance la novela."
+  },
+  "islas": [
+    {
+      "id": "isla_1",
+      "nombre": "ISLA I · UMBRAL",
+      "subtitulo": "Libro 1 — Corredor Sur explorado",
+      "x": 545,
+      "y": 145,
+      "bbox": [95, 18, 860, 340],
+      "familia": "umbral"
+    },
+    {
+      "id": "isla_2",
+      "nombre": "ISLA II · EL PURGATORIO",
+      "subtitulo": "Riscos minerales y fauna acorazada",
+      "x": 760,
+      "y": 330,
+      "bbox": [635, 100, 995, 425],
+      "familia": "purgatorio"
+    },
+    {
+      "id": "isla_3",
+      "nombre": "ISLA III · PRIMORDIALES",
+      "subtitulo": "Paleoflora Voynich · Cuenca Resonante",
+      "x": 965,
+      "y": 425,
+      "bbox": [585, 210, 1175, 815],
+      "familia": "voynich"
+    },
+    {
+      "id": "isla_4",
+      "nombre": "ISLA IV · BASTIÓN SILENTE",
+      "subtitulo": "Altiplanos de Quietud natural",
+      "x": 385,
+      "y": 760,
+      "bbox": [95, 635, 760, 880],
+      "familia": "silente"
+    }
+  ],
+  "zonas_exploradas": [
+    {
+      "id": "corredor_libro1",
+      "nombre": "Corredor Sur · Isla I (Libro 1)",
+      "cx": 534,
+      "cy": 292,
+      "rx": 46,
+      "ry": 44,
+      "difuminado": 18
+    },
+    {
+      "id": "borde_menta",
+      "nombre": "Referencia lejana · Menta Basin",
+      "cx": 422,
+      "cy": 205,
+      "rx": 28,
+      "ry": 22,
+      "difuminado": 16
+    },
+    {
+      "id": "referencia_voynich",
+      "nombre": "Referencia futura · Cuenca Resonante",
+      "cx": 968,
+      "cy": 462,
+      "rx": 52,
+      "ry": 52,
+      "difuminado": 24
+    }
+  ],
+  "nodos_corredor_local": [
+    {
+      "id": "basalto",
+      "nombre": "Brecha de Basalto",
+      "arco": "Cap. 2",
+      "x_km": -18,
+      "y_km": 46,
+      "color": "#d97757",
+      "descripcion": "Cueva y farallón donde Leo sobrevive al Acorazado de la Cresta antes de cruzar el Pozo Muerto."
+    },
+    {
+      "id": "mason",
+      "nombre": "Cabaña de Mason",
+      "arco": "Cap. 3 / Hito I",
+      "x_km": -12,
+      "y_km": 68,
+      "color": "#e2b857",
+      "descripcion": "Claro protegido por el Pozo Muerto. Convalecencia de 3–4 semanas y aprendizaje básico de Flujo y Quietud."
+    },
+    {
+      "id": "puerto_raiz",
+      "nombre": "Puerto Raíz",
+      "arco": "Arco I / Hito II",
+      "x_km": 0,
+      "y_km": 0,
+      "color": "#e86452",
+      "descripcion": "Estuario sur edificado dentro del esqueleto fósil de un titán. Cerco militar, Haimara, Segadores y fuga en Bastión Móvil."
+    },
+    {
+      "id": "fuerte",
+      "nombre": "El Fuerte (Cápsula 2)",
+      "arco": "Arco II",
+      "x_km": 235,
+      "y_km": 425,
+      "color": "#7fb8e8",
+      "descripcion": "Base de basalto y refugio subterráneo (~485 km al noreste de Puerto Raíz en Bastión, lejos del claro de Mason). Entrega de 15–30 refugiados, impacto del Keraunos, robo de cápsula y huida a pie."
+    },
+    {
+      "id": "dacorpa",
+      "nombre": "Dacorpa",
+      "arco": "Arco III",
+      "x_km": -70,
+      "y_km": 695,
+      "color": "#f0c36e",
+      "descripcion": "Montaña de 1,5 km × 750 m tallada hace milenios en cilindros (~30.000 hab.), a ~405 km al noroeste del Fuerte (~3 semanas a pie). Favelas en roca abajo, lujo arriba y acceso interior."
+    }
+  ],
+  "nodos_globales": [
+    {
+      "id": "g_puerto_raiz",
+      "nombre": "Puerto Raíz",
+      "x": 536,
+      "y": 282,
+      "color": "#e86452",
+      "detalle": "Costa sur de Isla I · Estuario del titán fósil (verificado en tierra firme)."
+    },
+    {
+      "id": "g_fuerte",
+      "nombre": "El Fuerte",
+      "x": 541,
+      "y": 274,
+      "color": "#7fb8e8",
+      "detalle": "Al noreste de Puerto Raíz (~485 km en Bastión Móvil), lejos de la cabaña de Mason."
+    },
+    {
+      "id": "g_dacorpa",
+      "nombre": "Dacorpa (≈890 km)",
+      "x": 535,
+      "y": 268,
+      "color": "#f0c36e",
+      "detalle": "Corredor sur de Isla I · ~405 km al noroeste del Fuerte (~3 semanas a pie)."
+    },
+    {
+      "id": "g_menta",
+      "nombre": "Menta Basin",
+      "x": 408,
+      "y": 185,
+      "color": "#7dd4b8",
+      "detalle": "Inmensa cuenca fúngica (miles de km). Referencia lejana más allá de Dacorpa."
+    },
+    {
+      "id": "g_cuenca_azul",
+      "nombre": "Cuenca Resonante (Voynich)",
+      "x": 968,
+      "y": 456,
+      "color": "#5cb8f2",
+      "detalle": "Isla III · Libro 2: paleoflora anómala inspirada en el Manuscrito Voynich y estanques cerúleos."
+    }
+  ]
+}

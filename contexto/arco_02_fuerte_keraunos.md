@@ -32,18 +32,18 @@ Diseño narrativo acordado para el tramo posterior a la fuga de **Puerto Raíz**
 ---
 
 ## 3. Secuencia de Sucesos del Arco
-1. **Infiltración:** Esconden el Bastión dañado en el bosque exterior (no entran a lo ancho a una base militar) y se cuelan aprovechando el nerviosismo del puesto y la tormenta entrante.
-2. **Captura y coartada:** Los descubren antes de acceder al núcleo. Se hacen pasar por **supervivientes civiles** y quedan retenidos bajo interrogatorio en el subterráneo.
+1. **Llegada con refugiados y coartada:** El Bastión Móvil trae entre **15 y 30 civiles refugiados** de Puerto Raíz. Llegar solo tres desconocidos sería demasiado sospechoso; entregar a esos supervivientes ante la tormenta entrante hace creíble su coartada y da motivos al puesto para admitirlos dentro.
+2. **Retención e interrogatorio:** Aunque la coartada civil explica los refugiados, los mandos del fuerte **sospechan rápidamente de qué persona común es capaz de arrancar y conducir un Bastión Móvil**. El trío queda retenido bajo interrogatorio en el subterráneo, separado de los civiles.
 3. **El descenso del *Keraunos* (`06`):**
-   - Protocolo de descenso al refugio subterráneo de basalto ante la tormenta extrema.
+   - Protocolo de descenso al refugio subterráneo de basalto ante la tormenta extrema (donde los refugiados quedan a salvo).
    - El **Clase A de vigilancia** (y el personal que permanece arriba) activa *Flujo / Caudal*, actuando como faro.
    - El *Keraunos* desciende en picado y clava su descarga en el fuerte (**7–12 t TNT**). Desde abajo se escucha un estruendo surreal que sacude el techo entero; el puesto superior queda devastado y el Bastión inutilizado dentro del radio térmico/expansivo.
    - El impacto deja claro el terror absoluto del *Keraunos*: ni un **Clase A** arriba puede detenerlo.
 4. **Oportunidad y combate (escala realista):**
-   - El **Clase A superviviente** (del subterráneo) se ocupa de evaluar daños y coordinar el estado de emergencia arriba/en el acceso.
+   - El **Clase A superviviente** (del subterráneo) se ocupa de evaluar daños, asegurar a los refugiados y coordinar el estado de emergencia arriba/en el acceso.
    - **Guardias de Clase inferior (C / B bajo)** quedan custodiando al trío en el subterráneo.
    - **Nina roba una cápsula de resonancia** del almacén subterráneo (donde hay bastantes guardadas, delatando su valor estratégico — no la sacan del Bastión destruido). No saben exactamente adónde lleva, solo que es un punto mayor.
-   - **Pelea en corto + fuga:** Leo, Makusi y Nina se zafan de los guardias inferiores (primera pelea real coordinada del trío; paso concreto de Leo usando *Caudal* consciente con coste físico) y escapan por un **conducto de ventilación / drenaje lateral**.
+   - **Pelea en corto + fuga:** Leo, Makusi y Nina se zafan de los guardias inferiores (primera pelea real coordinada del trío; paso concreto de Leo usando *Caudal* consciente con coste físico) y escapan por un **conducto de ventilación / drenaje lateral**. Los refugiados quedan a salvo bajo tierra para ser protegidos o procesados por la guarnición superviviente, liberando al trío para continuar **a solas**.
 5. **Cierre cinematográfico:**
    - En mitad de la nada, a pie y sin vehículo, vuelven la vista atrás: el fuerte humea reducido a ruinas y restos dispersos.
    - La tormenta se aleja en el horizonte, y **una silueta alada colosal** (32–35 m de envergadura) cruza fugazmente entre las nubes.

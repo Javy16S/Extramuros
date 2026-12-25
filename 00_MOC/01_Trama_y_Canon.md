@@ -22,6 +22,7 @@ titulo: MOC — Trama y Canon
 
 - [[contexto/debate_arquitectura_post_puerto_raiz|Debate: Arquitectura Post-Puerto Raíz]] — Propuestas pendientes de consolidar en el roadmap.
 - [[contexto/arco_02_fuerte_keraunos|Arco II: El Fuerte y el Keraunos]] — Borrador acordado tras la fuga de Puerto Raíz (infiltración, *Keraunos*, robo de cápsula y huida a pie).
+- [[contexto/arco_03_dacorpa|Arco III: Dacorpa (La Ciudad de los Anillos)]] — Borrador acordado tras el Fuerte (montaña milenaria tallada en cilindros, favelas excavadas en roca, cambio día/noche y túneles interiores).
 
 ## Estilo y Calidad Editorial
 

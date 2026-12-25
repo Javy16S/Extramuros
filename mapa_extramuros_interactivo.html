@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EXTRAMUROS — Atlas Interactivo (12.742 km)</title>
+<style>
+  :root {
+    --bg: #08111b;
+    --panel: rgba(12, 22, 34, 0.94);
+    --gold: #dfc07b;
+    --gold-dim: rgba(223, 192, 123, 0.35);
+    --text: #e6ecf2;
+    --muted: #93a7bc;
+    --accent: #5cb8f2;
+    --danger: #e86452;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+  }
+  #sidebar {
+    width: 330px;
+    min-width: 300px;
+    background: var(--panel);
+    border-right: 1px solid var(--gold-dim);
+    display: flex;
+    flex-direction: column;
+    padding: 18px 16px;
+    gap: 14px;
+    overflow-y: auto;
+    z-index: 10;
+  }
+  h1 {
+    font-family: Georgia, serif;
+    font-size: 1.25rem;
+    color: var(--gold);
+    letter-spacing: 0.04em;
+  }
+  .subtitle {
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+  .section {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .section-title {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--gold);
+    font-weight: 700;
+  }
+  .btn-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  button {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.16);
+    color: var(--text);
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    flex: 1 1 auto;
+  }
+  button:hover { background: rgba(223, 192, 123, 0.16); border-color: var(--gold); }
+  button.active { background: rgba(223, 192, 123, 0.24); border-color: var(--gold); color: #fff; font-weight: 600; }
+  label.toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.83rem;
+    cursor: pointer;
+    padding: 3px 0;
+  }
+  label.toggle input { accent-color: var(--gold); width: 15px; height: 15px; }
+  .card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(223,192,123,0.22);
+    border-radius: 6px;
+    padding: 10px 11px;
+    font-size: 0.8rem;
+    line-height: 1.42;
+  }
+  .card h3 { font-family: Georgia, serif; color: var(--gold); font-size: 0.95rem; margin-bottom: 3px; }
+  .card .badge { font-size: 0.7rem; color: var(--accent); font-weight: 600; margin-bottom: 6px; display: block; }
+  .node-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    border-radius: 5px;
+    font-size: 0.81rem;
+    cursor: pointer;
+    background: rgba(255,255,255,0.025);
+    border: 1px solid transparent;
+  }
+  .node-item:hover { border-color: var(--gold-dim); background: rgba(255,255,255,0.06); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; border: 1px solid #fff; }
+  #viewport {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    background: #060e17;
+    cursor: grab;
+  }
+  #viewport:active { cursor: grabbing; }
+  #viewport.ruler { cursor: crosshair; }
+  canvas { display: block; width: 100%; height: 100%; }
+  #hud {
+    position: absolute;
+    bottom: 14px;
+    right: 14px;
+    background: rgba(8, 16, 26, 0.88);
+    border: 1px solid var(--gold-dim);
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 0.77rem;
+    color: var(--muted);
+    pointer-events: none;
+    line-height: 1.4;
+  }
+  #hud strong { color: var(--gold); }
+  #rulerBox {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    max-width: 280px;
+    background: rgba(8, 16, 26, 0.94);
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    padding: 9px 13px;
+    font-size: 0.8rem;
+    display: none;
+    line-height: 1.45;
+    z-index: 20;
+  }
+  #rulerBox strong { color: var(--accent); }
+</style>
+</head>
+<body>
+<aside id="sidebar">
+  <div>
+    <h1>EXTRAMUROS</h1>
+    <div class="subtitle">Atlas Cartográfico Interactivo · Escala calibrada: <strong>1 Archipiélago = 12.742 km</strong> (Tierra real).</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Modo de Vista</div>
+    <div class="btn-row">
+      <button id="btnGlobal" class="active">Mundo (12.742 km)</button>
+      <button id="btnCorridor">Corredor Libro 1</button>
+    </div>
+    <div class="btn-row">
+      <button id="btnReset">Centrar vista</button>
+      <button id="btnRuler">Regla km</button>
+      <button id="btnExport">Exportar PNG</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Capas</div>
+    <label class="toggle"><span>Horizonte Oscuro (sombreado)</span><input type="checkbox" id="chkFog" checked /></label>
+    <label class="toggle"><span>Micro-biomas procedurales</span><input type="checkbox" id="chkBiomes" checked /></label>
+    <label class="toggle"><span>Rutas y etiquetas</span><input type="checkbox" id="chkPins" checked /></label>
+    <label class="toggle"><span>Cuadrícula métrica</span><input type="checkbox" id="chkGrid" /></label>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Puntos Canónicos</div>
+    <div id="nodeList" style="display:flex;flex-direction:column;gap:5px;"></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ficha Seleccionada</div>
+    <div class="card" id="infoCard">
+      <h3>Selecciona un nodo</h3>
+      <span class="badge">Libro 1 · Isla I y Referencias</span>
+      Haz clic en cualquier punto del mapa o de la lista. Activa la <strong>Regla km</strong> para medir distancias reales y días estimados a pie (20 km/día) o en Bastión Móvil (500 km/día).
+    </div>
+  </div>
+</aside>
+
+<main id="viewport">
+  <canvas id="mapCanvas"></canvas>
+  <div id="rulerBox"></div>
+  <div id="hud">Rueda: zoom · Arrastrar: mover · <strong id="hudScale">Vista global</strong></div>
+</main>
+
+<script>
+const KM_PER_PX_GLOBAL = 12742 / 250; // ~50.968 km per base px (1200x896)
+const GLOBAL_W = 1200, GLOBAL_H = 896;
+
+const GLOBAL_NODES = [
+  { id: 'puerto_raiz', nombre: 'Puerto Raíz', arco: 'Arco I · Hito II', x: 536, y: 282, color: '#e86452',
+    desc: 'Estuario sur de Isla I levantado entre las vértebras y costillas fósiles de un titán. Cerco militar, Haimara, Segadores y fuga en Bastión Móvil.' },
+  { id: 'fuerte', nombre: 'El Fuerte (≈485 km NE)', arco: 'Arco II', x: 541, y: 274, color: '#7fb8e8',
+    desc: 'Base de basalto al noreste de Puerto Raíz, lejos del claro de Mason. Entrega de 15–30 refugiados, impacto del Keraunos y robo de la cápsula.' },
+  { id: 'dacorpa', nombre: 'Dacorpa (≈890 km)', arco: 'Arco III', x: 535, y: 268, color: '#f0c36e',
+    desc: 'Montaña de 1,5 km × 750 m tallada hace milenios en cilindros (~30.000 hab.). Favelas excavadas en roca abajo, lujo construido a mano arriba y túneles interiores.' },
+  { id: 'menta', nombre: 'Menta Basin', arco: 'Referencia lejana', x: 408, y: 185, color: '#7dd4b8',
+    desc: 'Inmensa cuenca fúngica de miles de kilómetros. El corredor del Libro 1 no necesita llegar hasta su interior.' },
+  { id: 'isla2', nombre: 'Isla II · El Purgatorio', arco: 'Horizonte Oscuro', x: 760, y: 315, color: '#d99888',
+    desc: 'Riscos minerales, actividad geotérmica y fauna acorazada extrema. Sin explorar en el Libro 1.' },
+  { id: 'voynich', nombre: 'Cuenca Resonante (Voynich)', arco: 'Isla III · Libro 2', x: 968, y: 456, color: '#5cb8f2',
+    desc: 'Inspiración directa del Manuscrito Voynich: paleoflora anómala (bulbos translúcidos, raíces orgánicas, tallos en espiral) y canales cerúleos.' },
+  { id: 'isla4', nombre: 'Isla IV · Bastión Silente', arco: 'Horizonte Oscuro', x: 425, y: 760, color: '#b894dc',
+    desc: 'Altiplanos de basalto y minerales violetas de Quietud natural. Reserva para arcos avanzados.' }
+];
+
+const CORRIDOR_NODES = [
+  { id: 'c_basalto', nombre: 'Brecha de Basalto', arco: 'Cap. 2', x_km: -18, y_km: 46, color: '#d97757',
+    desc: 'Farallón y caverna donde Leo sobrevive al Acorazado de la Cresta antes de alcanzar el claro de Mason.' },
+  { id: 'c_mason', nombre: 'Cabaña de Mason', arco: 'Cap. 3 · Hito I', x_km: -12, y_km: 68, color: '#e2b857',
+    desc: 'Claro rodeado por el Pozo Muerto. Convalecencia de 3–4 semanas, control básico del Flujo y cartel de Haimara.' },
+  { id: 'c_puerto', nombre: 'Puerto Raíz', arco: 'Arco I · Hito II', x_km: 0, y_km: 0, color: '#e86452',
+    desc: 'Punto de partida del corredor. A unos 72 km (~4 días a pie) al sur de la cabaña de Mason.' },
+  { id: 'c_fuerte', nombre: 'El Fuerte (Cápsula 2)', arco: 'Arco II', x_km: 235, y_km: 425, color: '#7fb8e8',
+    desc: 'Base de basalto y refugio subterráneo (~485 km al noreste de Puerto Raíz en Bastión, lejos del claro de Mason). Entrega de 15–30 refugiados, impacto del Keraunos y robo de la cápsula.' },
+  { id: 'c_dacorpa', nombre: 'Dacorpa', arco: 'Arco III', x_km: -70, y_km: 695, color: '#f0c36e',
+    desc: 'A ~405 km al noroeste del Fuerte (~3 semanas a pie siguiendo la brújula de Rumi Kawsay). Montaña milenaria tallada en cilindros.' }
+];
+
+const canvas = document.getElementById('mapCanvas');
+const ctx = canvas.getContext('2d');
+const vp = document.getElementById('viewport');
+const hudScale = document.getElementById('hudScale');
+const rulerBox = document.getElementById('rulerBox');
+
+let mode = 'global'; // 'global' | 'corridor'
+let showFog = true, showBiomes = true, showPins = true, showGrid = false;
+let rulerActive = false;
+let rulerPts = [];
+
+let camX = 0, camY = 0, zoom = 1;
+let dragging = false, lastX = 0, lastY = 0;
+
+// Offscreen procedural corridor & global base images
+const baseImg = new Image();
+let baseLoaded = false;
+baseImg.onload = () => { baseLoaded = true; render(); };
+baseImg.src = 'contexto/mapa_extramuros_biomas.png';
+
+const rawImg = new Image();
+let rawLoaded = false;
+rawImg.onload = () => { rawLoaded = true; render(); };
+rawImg.src = 'Mapa_Extramuros_Base_Limpia.jpg';
+
+// Hash & noise for live corridor procedural micro-biomes
+function hash(x, y, s) {
+  let h = (Math.imul(x, 374761393) + Math.imul(y, 668265263) + Math.imul(s, 1442695041)) >>> 0;
+  h = Math.imul(h ^ (h >>> 13), 1274126177) >>> 0;
+  return ((h ^ (h >>> 16)) >>> 0) / 4294967295;
+}
+function vnoise(x, y, s) {
+  const ix = Math.floor(x), iy = Math.floor(y);
+  const fx = x - ix, fy = y - iy;
+  const ux = fx * fx * (3 - 2 * fx), uy = fy * fy * (3 - 2 * fy);
+  const a = hash(ix, iy, s), b = hash(ix + 1, iy, s);
+  const c = hash(ix, iy + 1, s), d = hash(ix + 1, iy + 1, s);
+  return a + (b - a) * ux + (c - a) * uy + (a - b - c + d) * ux * uy;
+}
+function fbm(x, y, s, oct) {
+  let v = 0, amp = 0.5, f = 1, n = 0;
+  for (let i = 0; i < oct; i++) {
+    v += vnoise(x * f, y * f, s + i * 29) * amp;
+    n += amp; amp *= 0.5; f *= 2.05;
+  }
+  return v / n;
+}
+function lerpCol(a, b, t) {
+  t = Math.max(0, Math.min(1, t));
+  return [
+    Math.round(a[0] + (b[0] - a[0]) * t),
+    Math.round(a[1] + (b[1] - a[1]) * t),
+    Math.round(a[2] + (b[2] - a[2]) * t)
+  ];
+}
+
+// Pre-render high-detail corridor bitmap once (x_km: -480..260, y_km: -120..1080)
+const CORR_W = 740, CORR_H = 1000;
+const corrCanvas = document.createElement('canvas');
+corrCanvas.width = CORR_W; corrCanvas.height = CORR_H;
+const cctx = corrCanvas.getContext('2d');
+const imgData = cctx.createImageData(CORR_W, CORR_H);
+const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
+for (let y = 0; y < CORR_H; y++) {
+  const ykm = 880 - (y / CORR_H) * 990;
+  for (let x = 0; x < CORR_W; x++) {
+    const xkm = -260 + (x / CORR_W) * 640;
+    const n1 = fbm(xkm * 0.012, ykm * 0.012, 701, 4);
+    const n2 = fbm(xkm * 0.036 + 7.1, ykm * 0.036 - 2.3, 809, 3);
+    const n3 = fbm(xkm * 0.08 + 2.4, ykm * 0.08 + 6.7, 919, 3);
+    const coastY = -20 + Math.sin(xkm * 0.014) * 18 + Math.pow(Math.max(0, xkm + 15) / 210, 2) * 32 + (n1 - 0.5) * 28;
+    let rgb;
+    if (ykm < coastY) {
+      rgb = lerpCol([12, 34, 58], [28, 82, 110], clamp((ykm - coastY + 90) / 90));
+    } else {
+      const wy = ykm + (n1 - 0.5) * 220 + (n2 - 0.5) * 85;
+      const cForest = lerpCol([28, 70, 40], [54, 102, 56], n2);
+      const cScrub = lerpCol([62, 104, 58], [112, 126, 66], n3);
+      const cPlain = lerpCol([114, 126, 68], [164, 148, 86], n2);
+      const cMenta = lerpCol([72, 138, 126], [124, 184, 166], n2);
+      rgb = lerpCol(cForest, cScrub, clamp((wy - 210) / 220));
+      rgb = lerpCol(rgb, cPlain, clamp((wy - 450) / 240));
+      const mentaBlend = clamp((wy - 740) / 160) * clamp((-xkm + 10) / 200);
+      rgb = lerpCol(rgb, cMenta, mentaBlend);
+      const distDac = Math.hypot(xkm + 70, ykm - 695);
+      if (distDac < 66) rgb = lerpCol(rgb, lerpCol([164, 140, 84], [136, 120, 74], n3), clamp(1 - (distDac - 38) / 28) * 0.85);
+      const riverX = -130 + Math.sin(ykm * 0.012) * 32 + ykm * 0.04;
+      if (ykm > 200 && Math.abs(xkm - riverX) < 5.0) rgb = [46, 118, 154];
+      else {
+        const s = 0.88 + n3 * 0.24;
+        rgb = [Math.min(255, rgb[0] * s), Math.min(255, rgb[1] * s), Math.min(255, rgb[2] * s)];
+      }
+    }
+    const idx = (y * CORR_W + x) * 4;
+    imgData.data[idx] = rgb[0];
+    imgData.data[idx + 1] = rgb[1];
+    imgData.data[idx + 2] = rgb[2];
+    imgData.data[idx + 3] = 255;
+  }
+}
+cctx.putImageData(imgData, 0, 0);
+
+function resize() {
+  canvas.width = vp.clientWidth * devicePixelRatio;
+  canvas.height = vp.clientHeight * devicePixelRatio;
+  render();
+}
+window.addEventListener('resize', resize);
+
+function resetView() {
+  const cw = vp.clientWidth, ch = vp.clientHeight;
+  if (mode === 'global') {
+    zoom = Math.min(cw / GLOBAL_W, ch / GLOBAL_H) * 0.96;
+    camX = (cw - GLOBAL_W * zoom) / 2;
+    camY = (ch - GLOBAL_H * zoom) / 2;
+  } else {
+    zoom = Math.min(cw / CORR_W, ch / CORR_H) * 0.94;
+    camX = (cw - CORR_W * zoom) / 2;
+    camY = (ch - CORR_H * zoom) / 2;
+  }
+  render();
+}
+
+function worldToKm(wx, wy) {
+  if (mode === 'global') return [wx * KM_PER_PX_GLOBAL, wy * KM_PER_PX_GLOBAL];
+  return [-260 + (wx / CORR_W) * 640, 880 - (wy / CORR_H) * 990];
+}
+function kmToCorridor(xkm, ykm) {
+  return [((xkm + 260) / 640) * CORR_W, ((880 - ykm) / 990) * CORR_H];
+}
+
+function populateNodes() {
+  const el = document.getElementById('nodeList');
+  el.innerHTML = '';
+  const list = mode === 'global' ? GLOBAL_NODES : CORRIDOR_NODES;
+  list.forEach(n => {
+    const row = document.createElement('div');
+    row.className = 'node-item';
+    row.innerHTML = `<span class="dot" style="background:${n.color}"></span><span>${n.nombre}</span>`;
+    row.onclick = () => focusNode(n);
+    el.appendChild(row);
+  });
+}
+
+function showCard(n) {
+  document.getElementById('infoCard').innerHTML =
+    `<h3>${n.nombre}</h3><span class="badge">${n.arco}</span>${n.desc}`;
+}
+
+function focusNode(n) {
+  showCard(n);
+  const cw = vp.clientWidth, ch = vp.clientHeight;
+  let wx, wy;
+  if (mode === 'global') { wx = n.x; wy = n.y; zoom = Math.max(zoom, 1.8); }
+  else { [wx, wy] = kmToCorridor(n.x_km, n.y_km); zoom = Math.max(zoom, 1.1); }
+  camX = cw / 2 - wx * zoom;
+  camY = ch / 2 - wy * zoom;
+  render();
+}
+
+function render() {
+  const dpr = devicePixelRatio;
+  ctx.save();
+  ctx.scale(dpr, dpr);
+  const cw = vp.clientWidth, ch = vp.clientHeight;
+  ctx.fillStyle = '#060e17';
+  ctx.fillRect(0, 0, cw, ch);
+
+  ctx.translate(camX, camY);
+  ctx.scale(zoom, zoom);
+
+  if (mode === 'global') {
+    const img = (showBiomes && showFog && baseLoaded) ? baseImg : (rawLoaded ? rawImg : baseImg);
+    if (img.complete && img.naturalWidth > 0) {
+      ctx.drawImage(img, 0, 0, GLOBAL_W, GLOBAL_H);
+    }
+    if (showFog && !showBiomes) {
+      // Optional dark hatching overlay over raw map
+      ctx.fillStyle = 'rgba(12, 16, 24, 0.52)';
+      ctx.fillRect(0, 0, GLOBAL_W, GLOBAL_H);
+      ctx.save();
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.beginPath(); ctx.ellipse(536, 290, 48, 46, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(968, 462, 54, 54, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    }
+    if (showGrid) {
+      const step = 1000 / KM_PER_PX_GLOBAL;
+      ctx.strokeStyle = 'rgba(223,192,123,0.18)';
+      ctx.lineWidth = 1 / zoom;
+      for (let x = 0; x <= GLOBAL_W; x += step) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, GLOBAL_H); ctx.stroke(); }
+      for (let y = 0; y <= GLOBAL_H; y += step) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(GLOBAL_W, y); ctx.stroke(); }
+    }
+    if (showPins && (!showFog || !showBiomes)) {
+      GLOBAL_NODES.forEach(n => {
+        ctx.fillStyle = n.color;
+        ctx.beginPath(); ctx.arc(n.x, n.y, 4.5 / Math.max(zoom, 0.8), 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = '#fff'; ctx.lineWidth = 1 / zoom; ctx.stroke();
+      });
+    }
+  } else {
+    ctx.drawImage(corrCanvas, 0, 0, CORR_W, CORR_H);
+    if (showGrid) {
+      ctx.strokeStyle = 'rgba(255,255,255,0.14)';
+      ctx.lineWidth = 1 / zoom;
+      for (let k = -400; k <= 200; k += 100) {
+        const [gx] = kmToCorridor(k, 0);
+        ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, CORR_H); ctx.stroke();
+      }
+      for (let k = 0; k <= 1000; k += 100) {
+        const [, gy] = kmToCorridor(0, k);
+        ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(CORR_W, gy); ctx.stroke();
+      }
+    }
+    if (showPins) {
+      const p = id => kmToCorridor(...Object.values(CORRIDOR_NODES.find(n => n.id === id)).slice(3, 5));
+      const [bx, by] = kmToCorridor(-18, 46);
+      const [mx, my] = kmToCorridor(-12, 68);
+      const [px, py] = kmToCorridor(0, 0);
+      const [fx, fy] = kmToCorridor(235, 425);
+      const [dx, dy] = kmToCorridor(-70, 695);
+
+      ctx.setLineDash([4, 4]); ctx.strokeStyle = '#e8c46e'; ctx.lineWidth = 2.2;
+      ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(mx, my); ctx.lineTo(px, py); ctx.stroke();
+      ctx.setLineDash([]); ctx.strokeStyle = '#7fb8e8'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(fx, fy); ctx.stroke();
+      ctx.setLineDash([7, 5]); ctx.strokeStyle = '#f0c36e'; ctx.lineWidth = 2.6;
+      ctx.beginPath(); ctx.moveTo(fx, fy); ctx.lineTo(dx, dy); ctx.stroke();
+      ctx.setLineDash([]);
+
+      CORRIDOR_NODES.forEach(n => {
+        const [nx, ny] = kmToCorridor(n.x_km, n.y_km);
+        ctx.fillStyle = 'rgba(0,0,0,0.65)';
+        ctx.beginPath(); ctx.arc(nx, ny, 7.5, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = n.color;
+        ctx.beginPath(); ctx.arc(nx, ny, 5.5, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.4; ctx.stroke();
+        ctx.font = 'bold 13px Segoe UI';
+        ctx.fillStyle = 'rgba(5,10,16,0.9)'; ctx.fillText(n.nombre, nx + 11, ny + 5);
+        ctx.fillStyle = '#f5f7fa'; ctx.fillText(n.nombre, nx + 10, ny + 4);
+      });
+    }
+    if (showFog) {
+      // Soft dark border indicating Horizonte Oscuro outside corridor
+      const grad = ctx.createRadialGradient(CORR_W * 0.45, CORR_H * 0.55, 220, CORR_W * 0.5, CORR_H * 0.5, 560);
+      grad.addColorStop(0, 'rgba(10,14,22,0)');
+      grad.addColorStop(1, 'rgba(10,14,22,0.58)');
+      ctx.fillStyle = grad; ctx.fillRect(0, 0, CORR_W, CORR_H);
+    }
+  }
+
+  // Ruler line
+  if (rulerPts.length > 0) {
+    ctx.strokeStyle = '#5cb8f2'; ctx.lineWidth = 2.5 / zoom; ctx.setLineDash([6 / zoom, 4 / zoom]);
+    ctx.beginPath(); ctx.moveTo(rulerPts[0][0], rulerPts[0][1]);
+    if (rulerPts[1]) ctx.lineTo(rulerPts[1][0], rulerPts[1][1]);
+    ctx.stroke(); ctx.setLineDash([]);
+    rulerPts.forEach(pt => {
+      ctx.fillStyle = '#5cb8f2';
+      ctx.beginPath(); ctx.arc(pt[0], pt[1], 5 / zoom, 0, Math.PI * 2); ctx.fill();
+    });
+  }
+
+  ctx.restore();
+  hudScale.textContent = mode === 'global'
+    ? `Mundo (zoom ${zoom.toFixed(2)}× · ~${(100 / (zoom * KM_PER_PX_GLOBAL) * 1000).toFixed(0)} px/1000 km)`
+    : `Corredor Sur Isla I (zoom ${zoom.toFixed(2)}×)`;
+}
+
+function screenToWorld(sx, sy) {
+  return [(sx - camX) / zoom, (sy - camY) / zoom];
+}
+
+vp.addEventListener('mousedown', e => {
+  if (rulerActive) {
+    const rect = vp.getBoundingClientRect();
+    const w = screenToWorld(e.clientX - rect.left, e.clientY - rect.top);
+    if (rulerPts.length >= 2) rulerPts = [];
+    rulerPts.push(w);
+    if (rulerPts.length === 2) {
+      const a = worldToKm(...rulerPts[0]), b = worldToKm(...rulerPts[1]);
+      const dist = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      rulerBox.style.display = 'block';
+      rulerBox.innerHTML = `<strong>Distancia medida:</strong> ${Math.round(dist).toLocaleString('es-ES')} km<br>` +
+        `A pie (20 km/día): <strong>~${(dist / 20).toFixed(1)} días</strong><br>` +
+        `En Bastión Móvil (~500 km/día): <strong>~${(dist / 500).toFixed(1)} días</strong>`;
+    } else {
+      rulerBox.style.display = 'block';
+      rulerBox.innerHTML = 'Haz clic en el <strong>segundo punto</strong> para medir.';
+    }
+    render();
+    return;
+  }
+  dragging = true; lastX = e.clientX; lastY = e.clientY;
+});
+window.addEventListener('mousemove', e => {
+  if (!dragging) return;
+  camX += e.clientX - lastX; camY += e.clientY - lastY;
+  lastX = e.clientX; lastY = e.clientY;
+  render();
+});
+window.addEventListener('mouseup', () => dragging = false);
+
+vp.addEventListener('wheel', e => {
+  e.preventDefault();
+  const rect = vp.getBoundingClientRect();
+  const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+  const wx = (mx - camX) / zoom, wy = (my - camY) / zoom;
+  const factor = e.deltaY < 0 ? 1.16 : 0.86;
+  zoom = Math.max(0.35, Math.min(12, zoom * factor));
+  camX = mx - wx * zoom; camY = my - wy * zoom;
+  render();
+}, { passive: false });
+
+document.getElementById('btnGlobal').onclick = () => {
+  mode = 'global';
+  document.getElementById('btnGlobal').classList.add('active');
+  document.getElementById('btnCorridor').classList.remove('active');
+  rulerPts = []; rulerBox.style.display = 'none';
+  populateNodes(); resetView();
+};
+document.getElementById('btnCorridor').onclick = () => {
+  mode = 'corridor';
+  document.getElementById('btnCorridor').classList.add('active');
+  document.getElementById('btnGlobal').classList.remove('active');
+  rulerPts = []; rulerBox.style.display = 'none';
+  populateNodes(); resetView();
+};
+document.getElementById('btnReset').onclick = resetView;
+document.getElementById('btnRuler').onclick = e => {
+  rulerActive = !rulerActive;
+  e.target.classList.toggle('active', rulerActive);
+  vp.classList.toggle('ruler', rulerActive);
+  if (!rulerActive) { rulerPts = []; rulerBox.style.display = 'none'; render(); }
+};
+document.getElementById('btnExport').onclick = () => {
+  const link = document.createElement('a');
+  link.download = mode === 'global' ? 'extramuros_vista_global.png' : 'extramuros_corredor_isla1.png';
+  link.href = canvas.toDataURL('image/png');
+  link.click();
+};
+document.getElementById('chkFog').onchange = e => { showFog = e.target.checked; render(); };
+document.getElementById('chkBiomes').onchange = e => { showBiomes = e.target.checked; render(); };
+document.getElementById('chkPins').onchange = e => { showPins = e.target.checked; render(); };
+document.getElementById('chkGrid').onchange = e => { showGrid = e.target.checked; render(); };
+
+populateNodes();
+resize();
+resetView();
+</script>
+</body>
+</html>

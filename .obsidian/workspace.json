@@ -4,40 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "00fc62a027cc0116",
+        "id": "59a464ecd8b21e3d",
         "type": "tabs",
         "children": [
           {
-            "id": "6bbc02977913d433",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "contexto/Mapa_Aereo_Zona1_Recorrido_Leo.jpg"
-              },
-              "icon": "lucide-image",
-              "title": "Mapa_Aereo_Zona1_Recorrido_Leo"
-            }
-          },
-          {
-            "id": "0f913bea60e6d3f3",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Mapa_Extramuros_Horizonte_Integrado.jpg"
-              },
-              "icon": "lucide-image",
-              "title": "Mapa_Extramuros_Horizonte_Integrado"
-            }
-          },
-          {
-            "id": "4f3be56701410c15",
+            "id": "a94621d116e1801d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "contexto/bestiario/06_keraunos/ficha_tecnica.md",
+                "file": "contexto/bestiario/08_nictia_waqay/ficha_tecnica.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -48,8 +24,7 @@
               "title": "ficha_tecnica"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,55 +180,62 @@
   "left-ribbon": {
     "hiddenItems": {
       "switcher:Abrir selector rápido": false,
-      "graph:Abrir vista gráfica": false,
       "canvas:Crear nuevo lienzo": false,
       "daily-notes:Abrir la nota de hoy": false,
       "templates:Insertar plantilla": false,
       "command-palette:Abrir paleta de comandos": false,
-      "bases:Crear nueva base": false
+      "bases:Crear nueva base": false,
+      "graph:Abrir vista gráfica": false
     }
   },
-  "active": "4f3be56701410c15",
+  "active": "a94621d116e1801d",
   "lastOpenFiles": [
-    "contexto/arco_02_fuerte_keraunos.md",
+    "contexto/bestiario/08_nictia_waqay/cuaderno_caine.jpg",
+    "contexto/bestiario/07_tigmo/cuaderno_caine.jpg",
     "contexto/bestiario/06_keraunos/cuaderno_caine.jpg",
-    "contexto/bestiario/06_keraunos/cuaderno_caine_intimidante_original.jpg",
-    "contexto/bestiario/05_chusa_wayra/ficha_tecnica.md",
-    "contexto/bestiario/01_acorazado_de_la_cresta/ficha_tecnica.md",
+    "contexto/bestiario/05_chusa_wayra/cuaderno_caine.jpg",
+    "contexto/bestiario/04_kolmor/cuaderno_caine.jpg",
+    "contexto/bestiario/03_golem_resonancia_rumi_kawsay/cuaderno_caine.jpg",
+    "contexto/bestiario/02_carronero_de_copa/cuaderno_caine.jpg",
     "contexto/bestiario/01_acorazado_de_la_cresta/cuaderno_caine.jpg",
-    "contexto/bestiario/00_amenaza_omega/ficha_tecnica.md",
-    "contexto/bestiario/README.md",
-    "contexto/azgaar/extramuros_azgaar_render.png",
-    "Mapa_Extramuros_Horizonte_Integrado.jpg",
-    "contexto/azgaar/extramuros_heightmap_preview.png",
-    "contexto/azgaar/extramuros_heightmap_azgaar.png",
-    "contexto/azgaar/generate_azgaar_heightmap.py",
-    "contexto/azgaar",
-    "contexto/vehiculos/bastion_movil/ficha_tecnica.md",
-    "contexto/biblia_mundo.md",
-    "contexto/atlas_cartografico.md",
-    "Mapa_Extramuros_Base_Limpia.jpg",
     "contexto/Mapa_Aereo_Zona1_Recorrido_Leo.jpg",
-    "Mapa_Extramuros_Horizonte_Integrado_UHD.png",
-    "contexto/distrito_siete_cartografia.md",
-    "contexto/debate_arquitectura_post_puerto_raiz.md",
-    "contexto/continuidad.md",
-    "contexto/roadmap.md",
-    "00_INICIO.md",
-    "00_MOC/05_Capitulos.md",
-    "00_MOC/06_Auditoria_y_Conflictos.md",
-    "00_MOC/04_Bestiario_y_Vehiculos.md",
-    "00_MOC/03_Personajes.md",
-    "00_MOC/02_Mundo_y_Mapas.md",
-    "00_MOC/01_Trama_y_Canon.md",
-    "00_MOC",
-    "capitulos/cap_02/informacion_capitulo/personajes.md",
-    "capitulos/cap_02/CAPITULO 2 JAVIER.md",
-    "contexto/propuesta_habilidad_haimara.md",
-    "capitulos/cap_01/CAPITULO JAVIER.md",
-    "capitulos/cap_01/cap_01.md",
-    "capitulos/cap_02/cap_02.md",
-    "capitulos/cap_01/informacion_capitulo/sucesos.md",
-    "capitulos/cap_01/Audio_Cap_01_JoseLavat.mp3"
+    "contexto/bestiario/06_keraunos/ficha_tecnica.md",
+    "contexto/arco_03_dacorpa.md",
+    "contexto/bestiario/README.md",
+    "contexto/biblia_mundo.md",
+    "_archivo/capitulos_sin_revisar/cap_08/informacion_capitulo/tramas.md",
+    "_archivo/capitulos_sin_revisar/cap_08/informacion_capitulo/sucesos.md",
+    "_archivo/capitulos_sin_revisar/cap_08/informacion_capitulo/resumen.md",
+    "_archivo/capitulos_sin_revisar/cap_08/informacion_capitulo/personajes.md",
+    "_archivo/capitulos_sin_revisar/cap_08/informacion_capitulo",
+    "_archivo/capitulos_sin_revisar/cap_08/cap_08.md",
+    "_archivo/capitulos_sin_revisar/cap_08",
+    "_archivo/capitulos_sin_revisar/cap_07/informacion_capitulo/tramas.md",
+    "_archivo/capitulos_sin_revisar/cap_07/informacion_capitulo/resumen.md",
+    "_archivo/capitulos_sin_revisar/cap_07/informacion_capitulo/sucesos.md",
+    "_archivo/capitulos_sin_revisar/cap_07/informacion_capitulo/personajes.md",
+    "_archivo/capitulos_sin_revisar/cap_07/cap_07.md",
+    "_archivo/capitulos_sin_revisar/cap_07/informacion_capitulo",
+    "_archivo/capitulos_sin_revisar/cap_07",
+    "_archivo/capitulos_sin_revisar/cap_06/informacion_capitulo/personajes.md",
+    "_archivo/capitulos_sin_revisar/cap_06/informacion_capitulo/tramas.md",
+    "_archivo/capitulos_sin_revisar/cap_06/informacion_capitulo/resumen.md",
+    "_archivo/capitulos_sin_revisar/cap_06/informacion_capitulo/sucesos.md",
+    "_archivo/capitulos_sin_revisar/cap_06/informacion_capitulo",
+    "_archivo/capitulos_sin_revisar/cap_06/cap_06.md",
+    "_archivo/capitulos_sin_revisar/cap_06",
+    "_archivo/capitulos_sin_revisar/cap_05/informacion_capitulo/tramas.md",
+    "_archivo/capitulos_sin_revisar/cap_05/informacion_capitulo/sucesos.md",
+    "_archivo/capitulos_sin_revisar/cap_05/informacion_capitulo/resumen.md",
+    "_archivo/capitulos_sin_revisar/cap_05/informacion_capitulo/personajes.md",
+    "_archivo/capitulos_sin_revisar/cap_05/informacion_capitulo",
+    "_archivo/capitulos_sin_revisar/cap_05/cap_05.md",
+    "_archivo/capitulos_sin_revisar/cap_05",
+    "_archivo/capitulos_sin_revisar/cap_04/informacion_capitulo/tramas.md",
+    "_archivo/capitulos_sin_revisar/cap_04/informacion_capitulo",
+    "_archivo/capitulos_sin_revisar/cap_04",
+    "contexto/bestiario/09_mudo_qara_kurku/cuaderno_caine.jpg",
+    "contexto/bestiario/08_soplo_blanco_yuraq_puyu/cuaderno_caine.jpg",
+    "Sin título.canvas"
   ]
 }

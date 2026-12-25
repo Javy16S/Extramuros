@@ -39,16 +39,18 @@ Documento maestro de macro-geografía, geometría planetaria y zonificación de 
   * La mitad septentrional de la isla se alza en un macizo de basalto oscuro cubierto por tormentas eléctricas permanentes, niebla densa y cumbres donde el oxígeno y la presión vuelven imposible la exploración civil.
 
 ### 🏝️ ISLA II — «Isla del Desamparo / El Purgatorio» (Norte-Centro)
+* **Reserva creativa (futuros libros):** Candidata ideal para reservar el **primer verdadero Dragón** de la saga (fauna **Clase A / S**), evitando quemar esa carta en Isla I (donde el cielo colosal ya pertenece al *Keraunos*).
 * **Vertiente Explorada (Sur):**
   * Riscos y agujas de roca rosa viva de *Zona 3 (Máxima Amenaza)*, rodeada por estrechos marítimos profundos. Cero refugio biológico.
 * **El Horizonte Oscuro de Isla II (Norte):**
   * La mitad norte de la isla asciende directamente hacia agujas negras volcánicas cubiertas por nubes de tormenta, territorio sin cartografiar.
 
 ### 🏝️ ISLA III — «Tierras Primordiales» (Este)
+* **Referencia biológica y estética (Libro 2):** Inspiración directa en el **Manuscrito Voynich** — paleobotánica anómala (raíces con morfología orgánica, bulbos translúcidos de savia luminosa, tallos en espiral, cámaras de semillas), redes de estanques cerúleos interconectados por canales naturales y diagramas/escrituras antiguas indescifrables.
 * **Vertiente Explorada (Oeste / Península Central y Sureste):**
   * La península occidental y valles fluviales centrales albergan las tierras habitables de expedición. En la ensenada del **extremo sureste** descansa la irrepetible **ZONA AZUL («La Cuenca Resonante»)**, una caldera tectónica resplandeciente de Flujo cerúleo y paleoflora cristalina.
 * **El Horizonte Oscuro de Isla III (Directamente al norte de la Zona Azul, abarcando el norte y este):**
-  * Justo por encima de la Zona Azul, prácticamente todo el territorio continental asciende hacia el Horizonte Oscuro: más del 50-60% de la masa de Isla III se convierte en murallas de basalto negro, abismos y frentes de tormenta perpetua con relámpagos púrpura que coronan la isla hasta sus costas septentrionales.
+  * Territorio sin cartografiar (*terra incognita*), representado en mapas mediante **sombreado cartográfico oscuro con tramado** (evitando nubes artificiales).
 
 ### 🏝️ ISLA IV — «El Bastión Silente» (Sur)
 * **Vertiente Explorada (Norte / Centro):**
@@ -57,7 +59,7 @@ Documento maestro de macro-geografía, geometría planetaria y zonificación de 
   * La cordillera meridional de la isla forma una muralla de picos volcánicos negros bajo sombras tormentosas.
 
 ### 🌍 EL ARCHIPIÉLAGO («Mundo Conocido») (Suroeste)
-* Conjunto de tierras y costas habitadas por la humanidad civil en un mundo propio (sin países ni continentes de la Tierra real), cercado por el **cinturón ciclónico permanente («El Fin del Mundo / Barrera Meteorológica»)**.
+* **Corresponde a la Tierra real** (Europa, Asia, América, África… — `1 Archipiélago = 12.742 km`), cercado por el **cinturón ciclónico permanente («El Fin del Mundo / Barrera Meteorológica»)**.
 * Sin cúpulas mágicas ni satélites globales: física atmosférica, tecnología analógica pre-digital y censura militar.
 
 ---
