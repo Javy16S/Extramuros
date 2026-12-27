@@ -12,7 +12,7 @@ aliases: ["09 · Sinapta", "Watuq"]
 
 # 🧬 Sinapta (*Watuq*)
 
-*(Lámina definitiva del Cuaderno de Caine — Hidra × sifonóforo de cinta — pendiente de regenerar tras `HTTP 503`).*
+![Lámina del Cuaderno de Caine](cuaderno_caine.jpg)
 
 ---
 
